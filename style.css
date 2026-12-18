@@ -1,0 +1,139 @@
+/* Thai-friendly Keynote styling for @slidev/theme-apple-basic (Light Mode) */
+:root {
+  --slidev-theme-primary: #0071e3;
+}
+
+/* Fix Slidev Goto dropdown leaking onto the right side of slides when closed */
+#slidev-goto-dialog.-top-20 {
+  display: none !important;
+}
+
+.slidev-layout {
+  font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.65;
+  color: #1d1d1f;
+}
+
+.slidev-layout h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: #1d1d1f;
+}
+
+.slidev-layout h2 {
+  font-weight: 600;
+  line-height: 1.35;
+  color: #1d1d1f;
+}
+
+.slidev-layout h3 {
+  font-weight: 600;
+  color: #333336;
+}
+
+.slidev-layout code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Subtle pill badge for part indicators */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: #e8f2ff;
+  color: #0066cc;
+  margin-bottom: 0.6rem;
+}
+
+.badge-green {
+  background: #e6f7ed;
+  color: #137333;
+}
+
+.badge-purple {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+.badge-amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Clean Keynote cards */
+.card {
+  background: #f5f5f7;
+  border: 1px solid #e5e5ea;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+.card-blue {
+  background: #f0f7ff;
+  border: 1px solid #cce3ff;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+.card-green {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+.card-red {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+.card-amber {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+/* Quiz answer reveal box */
+.quiz-answer {
+  margin-top: 0.75rem;
+  background: #f0fdf4;
+  border-left: 4px solid #16a34a;
+  border-radius: 0 12px 12px 0;
+  padding: 0.85rem 1.15rem;
+}
+
+/* Prompt quote box */
+.prompt-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0071e3;
+  border-radius: 0 12px 12px 0;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.92rem;
+}
+
+/* Compact table styling */
+.slidev-layout table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.slidev-layout th {
+  background: #f5f5f7;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 2px solid #d2d2d7;
+}
+
+.slidev-layout td {
+  padding: 0.48rem 0.75rem;
+  border-bottom: 1px solid #e5e5ea;
+}
