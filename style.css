@@ -138,3 +138,10 @@
   padding: 0.48rem 0.75rem;
   border-bottom: 1px solid #e5e5ea;
 }
+
+/* Compact code block wrapper for multi-function starter code slides */
+.code-compact pre,
+.code-compact code {
+  font-size: 0.72rem !important;
+  line-height: 1.45 !important;
+}

@@ -1311,6 +1311,10 @@ layout: default
 
 # โค้ดตั้งต้น: โหลด/เซฟไฟล์ และเพิ่มรายการ
 
+<div class="grid grid-cols-2 gap-4 mt-3 code-compact">
+  <div>
+    <div class="text-xs font-bold text-gray-500 mb-1">1) โหลดและบันทึกไฟล์ JSON</div>
+
 ```python
 import json
 import os
@@ -1318,21 +1322,26 @@ import os
 FILE_NAME = "expenses.json"
 
 def load_records():
-    """โหลดข้อมูลจากไฟล์ JSON (ถ้ายังไม่มีไฟล์ให้คืน list ว่าง)"""
     if not os.path.exists(FILE_NAME):
         return []
     with open(FILE_NAME, "r", encoding="utf-8") as f:
         return json.load(f)
 
 def save_records(records):
-    """บันทึกข้อมูลทั้งหมดลงไฟล์ JSON"""
     with open(FILE_NAME, "w", encoding="utf-8") as f:
         json.dump(records, f, ensure_ascii=False, indent=2)
+```
 
+  </div>
+  <div>
+    <div class="text-xs font-bold text-gray-500 mb-1">2) ฟังก์ชันเพิ่มรายการใหม่</div>
+
+```python
 def add_record(records):
     title = input("ชื่อรายการ: ")
-    rec_type = input("ประเภท (1 = รายรับ, 2 = รายจ่าย): ")
+    rec_type = input("ประเภท (1=รายรับ, 2=รายจ่าย): ")
     amount = float(input("จำนวนเงิน (บาท): "))
+
     records.append({
         "title": title,
         "type": "income" if rec_type == "1" else "expense",
@@ -1342,6 +1351,9 @@ def add_record(records):
     print("✅ บันทึกเรียบร้อย!\n")
 ```
 
+  </div>
+</div>
+
 ---
 layout: default
 ---
@@ -1350,25 +1362,40 @@ layout: default
 
 # โค้ดตั้งต้น: สรุปยอด และเมนูหลัก
 
+<div class="grid grid-cols-2 gap-4 mt-3 code-compact">
+  <div>
+    <div class="text-xs font-bold text-gray-500 mb-1">3) ฟังก์ชันแสดงสรุปยอด</div>
+
 ```python
 def show_summary(records):
     if not records:
         print("ยังไม่มีรายการครับ\n")
         return
+
     income = sum(r["amount"] for r in records if r["type"] == "income")
     expense = sum(r["amount"] for r in records if r["type"] == "expense")
+
     print("\n--- รายการทั้งหมด ---")
     for i, r in enumerate(records, 1):
         sign = "+" if r["type"] == "income" else "-"
         print(f"{i}. {r['title']} : {sign}{r['amount']:,.2f} บาท")
-    print(f"รายรับ: {income:,.2f} | รายจ่าย: {expense:,.2f} | คงเหลือ: {income - expense:,.2f} บาท\n")
 
-# --- เมนูหลักของโปรแกรม ---
+    print(f"รายรับ: {income:,.2f} | รายจ่าย: {expense:,.2f}")
+    print(f"คงเหลือ: {income - expense:,.2f} บาท\n")
+```
+
+  </div>
+  <div>
+    <div class="text-xs font-bold text-gray-500 mb-1">4) เมนูหลักของโปรแกรม</div>
+
+```python
 records = load_records()
+
 while True:
     print("=== โปรแกรมรายรับ-รายจ่าย ===")
-    print("1. เพิ่มรายการ  2. ดูสรุปยอด  3. ออกจากโปรแกรม")
+    print("1. เพิ่มรายการ  2. ดูสรุปยอด  3. ออก")
     choice = input("เลือกเมนู (1-3): ")
+
     if choice == "1":
         add_record(records)
     elif choice == "2":
@@ -1377,6 +1404,9 @@ while True:
         print("ขอบคุณที่ใช้งานครับ!")
         break
 ```
+
+  </div>
+</div>
 
 ---
 layout: default
