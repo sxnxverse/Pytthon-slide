@@ -1,0 +1,13 @@
+[build]
+  command = "pnpm run build"
+  publish = "dist"
+
+[build.environment]
+  # Slidev 51's toolchain (Vite) requires Node >= 20.19
+  NODE_VERSION = "22"
+
+# Slidev is a single-page app: serve index.html for direct links to slides (e.g. /12)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
