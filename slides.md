@@ -61,6 +61,182 @@ layout: default
 layout: section
 ---
 
+<span class="badge badge-amber">Pre-test · 5 นาที</span>
+
+# แบบทดสอบก่อนเรียน (10 ข้อ)
+
+ไม่ต้องกังวลถ้ายังทำไม่ได้นะครับ ตอบตามความเข้าใจตอนนี้ได้เลย เพื่อใช้วัดความก้าวหน้าหลังจบคอร์ส!
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Pre-test · ข้อ 1 – 2</span>
+
+# เช็กพื้นฐานก่อนเริ่มเรียน (1/5)
+
+<div class="grid grid-cols-2 gap-5 mt-5">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 1. ไฟล์โค้ดภาษา Python ใช้นามสกุลไฟล์อะไร?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> <code>.pt</code></li>
+      <li><b>ข.</b> <code>.py</code></li>
+      <li><b>ค.</b> <code>.python</code></li>
+      <li><b>ง.</b> <code>.txt</code></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 2. หากต้องการแสดงคำว่า <code>สวัสดี</code> ออกทางหน้าจอ ต้องใช้คำสั่งใด?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> <code>show("สวัสดี")</code></li>
+      <li><b>ข.</b> <code>echo("สวัสดี")</code></li>
+      <li><b>ค.</b> <code>print("สวัสดี")</code></li>
+      <li><b>ง.</b> <code>input("สวัสดี")</code></li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Pre-test · ข้อ 3 – 4</span>
+
+# เช็กพื้นฐานก่อนเริ่มเรียน (2/5)
+
+<div class="grid grid-cols-2 gap-5 mt-5">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 3. ในภาษา Python เครื่องหมายใดใช้เขียน "คอมเมนต์" ที่โปรแกรมจะไม่รัน?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> <code>#</code></li>
+      <li><b>ข.</b> <code>//</code></li>
+      <li><b>ค.</b> <code>@</code></li>
+      <li><b>ง.</b> <code>$</code></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 4. ข้อมูล <code>"100"</code> (มีเครื่องหมายคำพูดครอบ) เป็นข้อมูลชนิดใด?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> จำนวนเต็ม (<code>int</code>)</li>
+      <li><b>ข.</b> ทศนิยม (<code>float</code>)</li>
+      <li><b>ค.</b> ข้อความ (<code>str</code>)</li>
+      <li><b>ง.</b> ค่าความจริง (<code>bool</code>)</li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Pre-test · ข้อ 5 – 6</span>
+
+# เช็กพื้นฐานก่อนเริ่มเรียน (3/5)
+
+<div class="grid grid-cols-2 gap-5 mt-4">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-2">ข้อ 5. โค้ดนี้จะแสดงผลลัพธ์อะไร?</div>
+
+```python
+price = 50
+qty = 3
+print(price * qty)
+```
+
+    <div class="grid grid-cols-2 gap-2 text-sm text-gray-700 mt-3">
+      <div><b>ก.</b> <code>503</code></div>
+      <div><b>ข.</b> <code>53</code></div>
+      <div><b>ค.</b> <code>150</code></div>
+      <div><b>ง.</b> <code>price * qty</code></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-2">ข้อ 6. โค้ดนี้จะแสดงคำว่าอะไร?</div>
+
+```python
+score = 70
+if score >= 50:
+    print("ผ่าน")
+else:
+    print("ไม่ผ่าน")
+```
+
+    <div class="grid grid-cols-2 gap-2 text-sm text-gray-700 mt-2">
+      <div><b>ก.</b> <code>ผ่าน</code></div>
+      <div><b>ข.</b> <code>ไม่ผ่าน</code></div>
+      <div><b>ค.</b> <code>70</code></div>
+      <div><b>ง.</b> ไม่แสดงอะไรเลย</div>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Pre-test · ข้อ 7 – 8</span>
+
+# เช็กพื้นฐานก่อนเริ่มเรียน (4/5)
+
+<div class="grid grid-cols-2 gap-5 mt-5">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 7. หากต้องการให้โปรแกรมทำคำสั่งเดิมซ้ำๆ หลายรอบ ควรใช้คำสั่งกลุ่มใด?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> <code>if</code> / <code>else</code></li>
+      <li><b>ข.</b> <code>print</code> / <code>input</code></li>
+      <li><b>ค.</b> <code>for</code> / <code>while</code></li>
+      <li><b>ง.</b> <code>int</code> / <code>str</code></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-3">ข้อ 8. กำหนด <code>menus = ["กะเพรา", "ข้าวผัด", "ก๋วยเตี๋ยว"]</code> คำสั่ง <code>print(menus[0])</code> ได้อะไร?</div>
+    <ul class="space-y-2 text-sm text-gray-700">
+      <li><b>ก.</b> <code>กะเพรา</code></li>
+      <li><b>ข.</b> <code>ข้าวผัด</code></li>
+      <li><b>ค.</b> <code>ก๋วยเตี๋ยว</code></li>
+      <li><b>ง.</b> Error เพราะไม่มีตำแหน่งที่ 0</li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Pre-test · ข้อ 9 – 10</span>
+
+# เช็กพื้นฐานก่อนเริ่มเรียน (5/5)
+
+<div class="grid grid-cols-2 gap-5 mt-4">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-2">ข้อ 9. เมื่อรันโค้ดแล้วเจอ Error วิธีถาม AI ที่ได้ผลดีที่สุดคือข้อใด?</div>
+    <ul class="space-y-1.5 text-xs text-gray-700 leading-relaxed">
+      <li><b>ก.</b> พิมพ์แค่ว่า "โค้ดพัง ช่วยแก้หน่อย"</li>
+      <li><b>ข.</b> สั่งให้ลบแล้วเขียนใหม่ทั้งหมดโดยไม่ส่งโค้ดเดิม</li>
+      <li><b>ค.</b> ส่งทั้งโค้ด + ข้อความ Error ทั้งหมด + บอกเป้าหมายที่ต้องการ</li>
+      <li><b>ง.</b> ส่งเฉพาะบรรทัดแรกของโค้ดโดยไม่ต้องส่ง Error</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-2">ข้อ 10. ข้อใด <u>ไม่ควร</u> ทำเมื่อใช้ AI ช่วยเขียนโค้ด?</div>
+    <ul class="space-y-1.5 text-xs text-gray-700 leading-relaxed">
+      <li><b>ก.</b> ขอให้ AI ช่วยอธิบายโค้ดทีละบรรทัด</li>
+      <li><b>ข.</b> ลองรันและตรวจสอบโค้ดที่ AI เขียนให้ก่อนใช้งาน</li>
+      <li><b>ค.</b> นำรหัสผ่านหรือข้อมูลลับของลูกค้าไปวางในแชต AI</li>
+      <li><b>ง.</b> บอก AI ว่าเราเป็นมือใหม่ ขอโค้ดที่อ่านง่าย</li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: section
+---
+
 <span class="badge">Part 1</span>
 
 # เปิดคอร์ส & เตรียมเครื่อง
