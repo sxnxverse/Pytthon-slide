@@ -10,15 +10,25 @@
 
 .slidev-layout {
   font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  line-height: 1.65;
+  font-size: 0.96rem !important;
+  line-height: 1.5 !important;
   color: #1d1d1f;
-  padding-bottom: 2.5rem;
+  padding: 1.65rem 3rem 2.25rem 3rem !important;
+  height: 100%;
+  box-sizing: border-box;
 }
 
-.slidev-layout h1 {
+/* Safety net: allow smooth vertical scroll if any slide ever exceeds viewport height */
+.slidev-layout:not(.intro):not(.section):not(.fact):not(.statement):not(.center) {
+  overflow-y: auto;
+}
+
+.slidev-layout:not(.intro):not(.section):not(.fact):not(.statement) h1 {
+  font-size: 1.85rem !important;
   font-weight: 700;
   letter-spacing: -0.02em;
-  line-height: 1.25;
+  line-height: 1.25 !important;
+  margin-bottom: 0.6rem !important;
   color: #1d1d1f;
 }
 
@@ -31,22 +41,52 @@
 .slidev-layout h3 {
   font-weight: 600;
   color: #333336;
+  padding-top: 0 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  opacity: 1 !important;
+}
+
+.slidev-layout p {
+  margin-top: 0.35rem !important;
+  margin-bottom: 0.55rem !important;
+  line-height: 1.5 !important;
+}
+
+.slidev-layout ul,
+.slidev-layout ol {
+  margin-top: 0.25rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.slidev-layout li {
+  line-height: 1.5 !important;
 }
 
 .slidev-layout code {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
+/* Crisp, well-proportioned code blocks that never overflow */
+.slidev-layout pre.shiki,
+.slidev-layout .slidev-code {
+  font-size: 0.8rem !important;
+  line-height: 1.42 !important;
+  padding: 0.65rem 0.9rem !important;
+  margin-top: 0.4rem !important;
+  margin-bottom: 0.4rem !important;
+}
+
 /* Subtle pill badge for part indicators */
 .badge {
   display: inline-block;
-  padding: 0.2rem 0.75rem;
+  padding: 0.15rem 0.65rem;
   border-radius: 9999px;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 600;
   background: #e8f2ff;
   color: #0066cc;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.35rem;
 }
 
 .badge-green {
@@ -65,48 +105,76 @@
 }
 
 /* Clean Keynote cards */
+.card,
+.card-blue,
+.card-green,
+.card-red,
+.card-amber {
+  border-radius: 12px;
+  padding: 0.72rem 1rem;
+}
+
 .card {
   background: #f5f5f7;
   border: 1px solid #e5e5ea;
-  border-radius: 14px;
-  padding: 1rem 1.25rem;
 }
 
 .card-blue {
   background: #f0f7ff;
   border: 1px solid #cce3ff;
-  border-radius: 14px;
-  padding: 1rem 1.25rem;
 }
 
 .card-green {
   background: #f0fdf4;
   border: 1px solid #bbf7d0;
-  border-radius: 14px;
-  padding: 1rem 1.25rem;
 }
 
 .card-red {
   background: #fef2f2;
   border: 1px solid #fecaca;
-  border-radius: 14px;
-  padding: 1rem 1.25rem;
 }
 
 .card-amber {
   background: #fffbeb;
   border: 1px solid #fde68a;
-  border-radius: 14px;
-  padding: 1rem 1.25rem;
+}
+
+/* Remove theme's huge default paragraph/list margins inside cards */
+.card p,
+.card-blue p,
+.card-green p,
+.card-red p,
+.card-amber p {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.card ul,
+.card-blue ul,
+.card-green ul,
+.card-red ul,
+.card-amber ul {
+  margin-top: 0.25rem !important;
+  margin-bottom: 0 !important;
+}
+
+.card li,
+.card-blue li,
+.card-green li,
+.card-red li,
+.card-amber li {
+  line-height: 1.45 !important;
 }
 
 /* Quiz answer reveal box */
 .quiz-answer {
-  margin-top: 0.75rem;
+  margin-top: 0.5rem;
   background: #f0fdf4;
   border-left: 4px solid #16a34a;
-  border-radius: 0 12px 12px 0;
-  padding: 0.85rem 1.15rem;
+  border-radius: 0 10px 10px 0;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
 }
 
 /* Prompt quote box */
@@ -114,34 +182,37 @@
   background: #f8fafc;
   border: 1px solid #cbd5e1;
   border-left: 4px solid #0071e3;
-  border-radius: 0 12px 12px 0;
-  padding: 0.85rem 1.1rem;
-  font-size: 0.92rem;
+  border-radius: 0 10px 10px 0;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
 }
 
 /* Compact table styling */
 .slidev-layout table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 0.84rem !important;
+  margin-top: 0.25rem;
+  margin-bottom: 0.45rem;
 }
 
 .slidev-layout th {
   background: #f5f5f7;
-  font-weight: 600;
+  font-weight: 600 !important;
   text-align: left;
-  padding: 0.5rem 0.75rem;
+  padding: 0.35rem 0.65rem !important;
   border-bottom: 2px solid #d2d2d7;
 }
 
 .slidev-layout td {
-  padding: 0.48rem 0.75rem;
+  padding: 0.35rem 0.65rem !important;
   border-bottom: 1px solid #e5e5ea;
 }
 
 /* Compact code block wrapper for multi-function starter code slides */
 .code-compact pre,
 .code-compact code {
-  font-size: 0.72rem !important;
-  line-height: 1.45 !important;
+  font-size: 0.7rem !important;
+  line-height: 1.38 !important;
 }
