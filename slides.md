@@ -587,9 +587,7 @@ layout: default
 
 <span class="badge badge-amber">Quiz ท้ายบทที่ 2</span>
 
-# ลองหาจุดผิดของโค้ดนี้ดูครับ!
-
-ผู้เรียนต้องการเขียนโปรแกรมรับรายรับ 2 ก้อนแล้วบวกกัน แต่พอลองพิมพ์ `100` กับ `250` ผลลัพธ์กลับได้ `100250`
+# พิมพ์ `100` กับ `250` แต่ผลลัพธ์ได้ `100250` ต้องแก้บรรทัดไหน?
 
 ```python
 income1 = input("รายรับก้อนที่ 1: ")
@@ -598,14 +596,15 @@ total = income1 + income2
 print(f"รวมรายรับทั้งหมด: {total} บาท")
 ```
 
-<div v-click class="quiz-answer">
-  <b>เฉลยขั้นที่ 1 (สาเหตุ):</b> <code>input()</code> คืนค่าเป็นข้อความ (<code>str</code>) การเอาข้อความมา <code>+</code> กันจึงเป็นการต่อตัวอักษร <code>"100" + "250" = "100250"</code>
+<div class="grid grid-cols-2 gap-2.5 mt-3 text-sm">
+  <div class="card"><b>ก.</b> เปลี่ยน <code>+</code> เป็น <code>*</code></div>
+  <div class="card"><b>ข.</b> ครอบ <code>input(...)</code> ด้วย <code>int()</code> หรือ <code>float()</code></div>
+  <div class="card"><b>ค.</b> ลบตัว <code>f</code> หน้าข้อความใน <code>print()</code></div>
+  <div class="card"><b>ง.</b> เปลี่ยนชื่อตัวแปร <code>total</code> เป็น <code>sum</code></div>
 </div>
 
 <div v-click class="quiz-answer">
-  <b>เฉลยขั้นที่ 2 (วิธีแก้):</b> ครอบด้วย <code>int()</code> หรือ <code>float()</code> ก่อนคำนวณ:<br>
-  <code>income1 = float(input("รายรับก้อนที่ 1: "))</code><br>
-  <code>income2 = float(input("รายรับก้อนที่ 2: "))</code>
+  <b>เฉลย: ข้อ ข!</b> เพราะ <code>input()</code> คืนค่าเป็นข้อความ (<code>str</code>) เสมอ การเอา <code>"100" + "250"</code> จึงได้ <code>"100250"</code> ต้องแปลงเป็นตัวเลขด้วย <code>float(input(...))</code> ก่อนบวกครับ
 </div>
 
 ---
@@ -817,27 +816,23 @@ layout: default
 
 <span class="badge badge-amber">Quiz ท้ายบทที่ 3</span>
 
-# ทายผลลัพธ์ของโค้ดนี้กันครับ
-
-โค้ดด้านล่างนี้จะพิมพ์ตัวเลขอะไรออกมาบ้าง?
+# โค้ดด้านล่างนี้จะพิมพ์ตัวเลขอะไรออกมาบ้าง?
 
 ```python
 for num in range(1, 7):
     if num % 2 == 0:
-        print(f"{num} เป็นเลขคู่")
+        print(num)
 ```
 
-<div v-click class="quiz-answer">
-  <b>เฉลยขั้นที่ 1 (ดูช่วงตัวเลข):</b> <code>range(1, 7)</code> จะสร้างตัวเลข <code>1, 2, 3, 4, 5, 6</code> (ไม่รวม 7)
+<div class="grid grid-cols-2 gap-2.5 mt-3 text-sm">
+  <div class="card"><b>ก.</b> <code>1, 3, 5</code></div>
+  <div class="card"><b>ข.</b> <code>2, 4, 6</code></div>
+  <div class="card"><b>ค.</b> <code>2, 4, 6, 8</code></div>
+  <div class="card"><b>ง.</b> <code>1, 2, 3, 4, 5, 6, 7</code></div>
 </div>
 
 <div v-click class="quiz-answer">
-  <b>เฉลยขั้นที่ 2 (ดูเงื่อนไข):</b> <code>num % 2 == 0</code> คือหาร 2 ลงตัว (เศษเป็น 0) ซึ่งก็คือ <b>เลขคู่</b>
-</div>
-
-<div v-click class="quiz-answer">
-  <b>ผลลัพธ์บนหน้าจอ:</b><br>
-  <code>2 เป็นเลขคู่</code> · <code>4 เป็นเลขคู่</code> · <code>6 เป็นเลขคู่</code>
+  <b>เฉลย: ข้อ ข!</b> เพราะ <code>range(1, 7)</code> ได้เลข <code>1, 2, 3, 4, 5, 6</code> (ไม่รวม 7) และ <code>num % 2 == 0</code> คือหาร 2 ลงตัว (เลขคู่) จึงพิมพ์ <code>2, 4, 6</code> ครับ
 </div>
 
 ---
@@ -1077,28 +1072,25 @@ layout: default
 
 <span class="badge badge-amber">Quiz ท้ายบทที่ 4</span>
 
-# เติมโค้ดในช่องว่าง `___` ให้สมบูรณ์
-
-ต้องการเพิ่มรายการค่าอาหาร 120 บาท ลงใน `records` แล้วแสดงจำนวนรายการทั้งหมด
+# ต้องเติมคำสั่งคู่ใดลงใน `___` เพื่อให้เพิ่มรายการและนับจำนวนได้?
 
 ```python
 records = []
-
-new_item = {
-    "title": "ข้าวมันไก่",
-    "amount": 120
-}
+new_item = {"title": "ข้าวมันไก่", "amount": 120}
 
 records.___(new_item)
 print(f"ตอนนี้มีทั้งหมด {___(records)} รายการ")
 ```
 
-<div v-click class="quiz-answer">
-  <b>เฉลยช่องที่ 1:</b> ใช้ <code>append</code> → <code>records.append(new_item)</code> เพื่อเพิ่ม dict เข้าไปท้าย list
+<div class="grid grid-cols-2 gap-2.5 mt-3 text-sm">
+  <div class="card"><b>ก.</b> <code>add</code> และ <code>count</code></div>
+  <div class="card"><b>ข.</b> <code>push</code> และ <code>size</code></div>
+  <div class="card"><b>ค.</b> <code>append</code> และ <code>len</code></div>
+  <div class="card"><b>ง.</b> <code>insert</code> และ <code>sum</code></div>
 </div>
 
 <div v-click class="quiz-answer">
-  <b>เฉลยช่องที่ 2:</b> ใช้ <code>len</code> → <code>len(records)</code> เพื่อนับจำนวนสมาชิกใน list (ผลลัพธ์: <code>ตอนนี้มีทั้งหมด 1 รายการ</code>)
+  <b>เฉลย: ข้อ ค!</b> ใช้ <code>records.append(new_item)</code> เพื่อเพิ่ม dict ต่อท้าย list และใช้ <code>len(records)</code> เพื่อนับจำนวนสมาชิก (ได้ผลลัพธ์ <code>ตอนนี้มีทั้งหมด 1 รายการ</code>)
 </div>
 
 ---
@@ -1252,16 +1244,17 @@ layout: default
 
 # เลือก Prompt ที่ดีที่สุดเมื่อโปรแกรม Error!
 
-สมมติคุณรันไฟล์ `expense.py` แล้วเกิด `ValueError: could not convert string to float: 'ห้าสิบ'` ข้อไหนคือการถาม AI ที่ดีที่สุด?
+รันไฟล์ `expense.py` แล้วเกิด `ValueError: could not convert string to float: 'ห้าสิบ'` ข้อใดคือการถาม AI ที่ดีที่สุด?
 
-<div class="space-y-2 mt-4 text-sm">
-  <div class="card"><b>A.</b> "โค้ดพัง ช่วยแก้ให้หน่อย"</div>
-  <div class="card"><b>B.</b> "เขียนโปรแกรมใหม่ให้หมดเลย อันนี้รันไม่ได้"</div>
-  <div class="card"><b>C.</b> "รันโค้ดนี้แล้วเจอ <code>ValueError: could not convert string to float: 'ห้าสิบ'</code> [แนบโค้ด] ช่วยอธิบายสาเหตุและแก้ให้รองรับกรณีผู้ใช้พิมพ์ผิดเป็นตัวอักษรด้วย"</div>
+<div class="grid grid-cols-2 gap-2.5 mt-3 text-xs">
+  <div class="card"><b>ก.</b> "โค้ดพัง ช่วยแก้ให้หน่อย"</div>
+  <div class="card"><b>ข.</b> "เขียนโปรแกรมใหม่ให้หมดเลย อันนี้รันไม่ได้"</div>
+  <div class="card"><b>ค.</b> "รันโค้ดนี้แล้วเจอ <code>ValueError: could not convert string to float: 'ห้าสิบ'</code> [แนบโค้ด] ช่วยอธิบายสาเหตุและแก้ให้ดักกรณีพิมพ์ตัวอักษรด้วย"</div>
+  <div class="card"><b>ง.</b> ส่งเฉพาะชื่อไฟล์ <code>expense.py</code> ไปให้ AI เดาเองว่าผิดตรงไหน</div>
 </div>
 
 <div v-click class="quiz-answer">
-  <b>เฉลย: ข้อ C!</b> เพราะให้ทั้ง <b>ข้อความ Error จริง</b> + <b>โค้ดเดิม</b> + <b>เป้าหมายที่ชัดเจน</b> (ให้ดักกรณีพิมพ์ผิดด้วย <code>try/except</code>) ทำให้ AI แก้ได้ตรงจุดและเรายังได้เรียนรู้สาเหตุไปด้วย
+  <b>เฉลย: ข้อ ค!</b> เพราะให้ทั้ง <b>ข้อความ Error จริง</b> + <b>โค้ดเดิม</b> + <b>เป้าหมายชัดเจน</b> (ให้ดักกรณีพิมพ์ผิดด้วย <code>try/except</code>) ทำให้ AI แก้ได้ตรงจุดและเรายังเข้าใจสาเหตุไปด้วย
 </div>
 
 ---
