@@ -18,7 +18,7 @@ layout: intro
 จากไม่เคยเขียนโค้ดเลย สู่การเขียน Python และใช้ AI ช่วยสร้างโปรแกรมจริง
 
 <div class="pt-8 text-sm text-gray-500">
-  เวิร์กชอป 2 รอบ (รอบละ 3 ชั่วโมง) · สำหรับมือใหม่สนิท<br>
+  เวิร์กชอป 3 รอบ (รอบละ 3 ชั่วโมง) · ตั้งแต่พื้นฐานจนถึง OOP &amp; AI<br>
   ผู้สอน: [ระบุชื่อผู้สอน] · วันที่: [ระบุวันที่]
 </div>
 
@@ -2062,9 +2062,9 @@ layout: center
 class: text-center
 ---
 
-<span class="badge badge-green">Wrap Up · จบครบทั้ง 2 รอบ</span>
+<span class="badge badge-green">Wrap Up · รอบที่ 2</span>
 
-# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI แล้ว 🎉
+# ยินดีด้วย! จบรอบที่ 2 แล้ว 🎉
 
 <div class="grid grid-cols-3 gap-4 mt-5 text-left">
   <div class="card">
@@ -2076,11 +2076,639 @@ class: text-center
     <p class="text-xs text-gray-600">Tuples/Sets/None, String Slicing, match/case, Try/Except, Modules, Dates, RegEx, PIP &amp; venv</p>
   </div>
   <div class="card-green">
-    <div class="font-bold text-green-700 mb-1">ก้าวต่อไปที่แนะนำ</div>
-    <p class="text-xs text-gray-700">ลองทำ <b>Post-test (ชุดเดียวกับ Pre-test)</b> เพื่อดูคะแนนที่เพิ่มขึ้น แล้วเริ่มนำ Python + AI ไปทุ่นแรงในงานจริง!</p>
+    <div class="font-bold text-green-700 mb-1">พร้อมลุยต่อรอบที่ 3</div>
+    <p class="text-xs text-gray-700">วันต่อไปเราจะเรียนรู้ <b>Python Classes &amp; OOP</b> เพื่อจัดโครงสร้างโปรเจกต์ขนาดใหญ่ให้เป็นระบบมืออาชีพ!</p>
   </div>
 </div>
 
 <div class="mt-6 text-sm text-gray-500">
-  ขอบคุณทุกคนที่ตั้งใจเรียนตลอดทั้ง 2 รอบครับ · มีคำถามเพิ่มเติมถามได้เลย!
+  คำถามเพิ่มเติมของรอบที่ 2? ถามได้เลยครับ · แล้วพบกันใหม่รอบที่ 3!
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">⏸️ หน้าคั่นระหว่างรอบ</span>
+
+# สิ้นสุดเนื้อหารอบที่ 2 (3 ชั่วโมง)
+
+<div class="card-amber max-w-xl mx-auto mt-5 text-sm">
+  <b>สำหรับผู้สอน / ผู้เรียน:</b> หยุดสไลด์วันนี้ไว้ที่หน้านี้ได้เลยครับ<br>
+  เลื่อนสไลด์หน้าถัดไปเมื่อเริ่มเรียน <b>รอบที่ 3 (วันต่อไป · Python Classes &amp; OOP)</b>
+</div>
+
+<div class="grid grid-cols-3 gap-3 max-w-2xl mx-auto mt-5 text-xs text-gray-600">
+  <div class="card"><b>Part 11</b><br>OOP, Classes, <code>__init__</code>, <code>self</code>, Properties, Methods &amp; Magic Methods</div>
+  <div class="card"><b>Part 12</b><br>Inheritance, Polymorphism, Encapsulation &amp; Inner Classes</div>
+  <div class="card-green"><b>Part 13</b><br>Mini-Project v3 (OOP + AI)</div>
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-purple">รอบที่ 3 · วันต่อไป (3 ชั่วโมง)</span>
+
+# Python Classes &amp; OOP
+
+ออกแบบโค้ดเชิงวัตถุ (Object-Oriented Programming) ให้เป็นระเบียบ ขยายต่อได้ง่าย และอ่านโค้ดระดับโปรออก
+
+---
+layout: default
+---
+
+<span class="badge badge-purple">รอบที่ 3 · Roadmap (3 ชั่วโมง)</span>
+
+# เส้นทางการเรียนรู้ — รอบที่ 3 (Python Classes)
+
+<div class="grid grid-cols-3 gap-4 mt-5">
+  <div class="card">
+    <div class="font-bold text-blue-600 mb-1">Part 11 · พื้นฐาน Class (75 นาที)</div>
+    <p class="text-xs text-gray-600">OOP, Classes/Objects, <code>__init__</code>, <code>self</code>, Class Properties, Class Methods, Magic Methods + Quiz</p>
+  </div>
+  <div class="card-blue">
+    <div class="font-bold text-blue-700 mb-1">Part 12 · เสาหลัก OOP (65 นาที)</div>
+    <p class="text-xs text-gray-700">Inheritance (สืบทอด), Polymorphism (หลายรูป), Encapsulation (ห่อหุ้มข้อมูล), Inner Classes + Quiz</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">Part 13 · Mini-Project v3 (40 นาที)</div>
+    <p class="text-xs text-gray-700">ให้ AI ช่วย Refactor โปรแกรม <code>expense_tracker.py</code> เป็นโครงสร้าง OOP แบบมืออาชีพ</p>
+  </div>
+</div>
+
+---
+layout: section
+---
+
+<span class="badge">Part 11</span>
+
+# พื้นฐาน OOP &amp; การสร้าง Class
+
+เปลี่ยนจาก `dict` กระจัดกระจาย มาสร้าง "พิมพ์เขียว" ที่รวมทั้งข้อมูลและพฤติกรรมไว้ด้วยกัน
+
+---
+layout: default
+---
+
+<span class="badge">Part 11 · Python OOP</span>
+
+# OOP (Object-Oriented Programming) คืออะไร?
+
+คือแนวคิดการเขียนโปรแกรมโดยมองทุกอย่างเป็น **"วัตถุ (Object)"** ที่มี **ข้อมูล (Attributes)** และ **การกระทำ (Methods)** อยู่ในก้อนเดียวกัน
+
+<div class="grid grid-cols-2 gap-4 mt-4">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">📐 Class = พิมพ์เขียว (Blueprint)</div>
+    <p class="text-sm text-gray-600">แบบแปลนกำหนดว่า "รายการเงิน (<code>Transaction</code>)" ต้องมีชื่อ จำนวนเงิน และทำอะไรได้บ้าง</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">📦 Object = ชิ้นงานจริง (Instance)</div>
+    <p class="text-sm text-gray-700">รายการที่สร้างจากพิมพ์เขียว เช่น <code>t1 = ค่ากาแฟ 60 บาท</code>, <code>t2 = เงินเดือน 25,000 บาท</code></p>
+  </div>
+</div>
+
+<div class="card-blue mt-4 text-sm">
+  <b>ทำไมต้องเรียน OOP?</b> โค้ดส่วนใหญ่ในโลกจริงและ Library ที่เรา <code>pip install</code> (เช่น <code>openpyxl</code>, <code>pandas</code>) ล้วนสร้างด้วย Class ทั้งหมด — อ่าน OOP ออก = ใช้ Library และคุม AI ได้คล่องขึ้นมาก!
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · Classes / Objects</span>
+
+# สร้าง `Class` และ `Object` แรก
+
+ใช้คำสั่ง `class` ตามด้วยชื่อคลาส (นิยมใช้ตัวใหญ่ขึ้นต้นแบบ **PascalCase** เช่น `Transaction`)
+
+```python
+# 1. สร้างพิมพ์เขียว (Class)
+class Coffee:
+    shop = "POS Cafe"
+    price = 60
+
+# 2. สร้างชิ้นงานจริง (Object) จาก Class
+cup1 = Coffee()
+cup2 = Coffee()
+
+print(cup1.shop)   # POS Cafe
+print(cup2.price)  # 60
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>จุดสังเกต</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li>สร้าง Object โดยเรียกชื่อคลาสพร้อมวงเล็บ <code>Coffee()</code></li>
+      <li>เข้าถึงข้อมูลข้างในด้วยจุด <code>.</code> เช่น <code>cup1.price</code></li>
+      <li>สร้างกี่ Object จาก 1 Class ก็ได้</li>
+    </ul>
+  </div>
+  <div class="card-amber text-xs">
+    แต่แบบข้างซ้าย <code>cup1</code> กับ <code>cup2</code> มีราคาเท่ากันหมด — ถ้าอยากให้แต่ละแก้วมีชื่อ/ราคาต่างกัน ต้องใช้ <code>__init__</code> ในหน้าถัดไปครับ!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · __init__ Method</span>
+
+# กำหนดค่าเริ่มต้นด้วย `__init__`
+
+`__init__` (ขีดล่าง 2 ตัวหน้า-หลัง) จะทำงาน **อัตโนมัติทันที** ทุกครั้งที่เราสร้าง Object ใหม่
+
+```python
+class Transaction:
+    def __init__(self, title, amount):
+        # เก็บค่าที่รับเข้ามาไว้ในตัว Object เอง
+        self.title = title
+        self.amount = amount
+
+# สร้าง Object ที่มีข้อมูลเฉพาะตัวได้เลย!
+t1 = Transaction("ค่ากาแฟ", 60)
+t2 = Transaction("ค่าข้าวกลางวัน", 85)
+
+print(f"{t1.title}: {t1.amount} บาท")
+print(f"{t2.title}: {t2.amount} บาท")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-blue">
+    <b><code>__init__</code> = Constructor</b><br>
+    ทำหน้าที่ "ประกอบร่าง" Object พร้อมใส่ข้อมูลเริ่มต้นตั้งแต่ตอนเกิด
+  </div>
+  <div class="card text-xs">
+    <b>เปรียบเทียบกับ <code>dict</code> แบบเดิม:</b><br>
+    • <code>dict</code>: อาจพิมพ์ key ผิดเป็น <code>"amout"</code> โดยไม่รู้ตัว<br>
+    • <code>class</code>: บังคับโครงสร้างชัดเจน มี autocomplete ใน VS Code!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · self Parameter</span>
+
+# ทำความเข้าใจ `self` Parameter
+
+`self` หมายถึง **"ตัว Object ก้อนนี้เอง"** ต้องใส่ไว้เป็นพารามิเตอร์ตัวแรกของ Method ใน Class เสมอ
+
+```python
+class Transaction:
+    def __init__(self, title, amount):
+        self.title = title
+        self.amount = amount
+
+    def show(self):
+        # self ทำให้ฟังก์ชันรู้ว่ากำลังอ่านข้อมูลของก้อนไหนอยู่
+        print(f"- {self.title}: {self.amount:,.2f} บาท")
+
+t1 = Transaction("กาแฟ", 60)
+t2 = Transaction("หนังสือ", 320)
+
+t1.show()  # Python ส่ง t1 เข้าไปเป็น self ให้อัตโนมัติ!
+t2.show()  # Python ส่ง t2 เข้าไปเป็น self ให้อัตโนมัติ!
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>ตอนเรียกใช้ ไม่ต้องส่ง <code>self</code> เอง!</b><br>
+    เขียนแค่ <code>t1.show()</code> Python จะแปลงเป็น <code>Transaction.show(t1)</code> ให้เบื้องหลังอัตโนมัติ
+  </div>
+  <div class="card-amber text-xs">
+    ⚠️ <b>Error ยอดฮิตของมือใหม่:</b> ลืมใส่ <code>self</code> ในวงเล็บของ Method → จะเจอ <code>TypeError: takes 0 positional arguments but 1 was given</code>!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · Class Properties</span>
+
+# Class Property vs Instance Property
+
+ข้อมูลในคลาสแบ่งเป็น 2 ระดับ: **ข้อมูลที่ใช้ร่วมกันทั้งคลาส** vs **ข้อมูลเฉพาะตัวของแต่ละ Object**
+
+```python
+class Transaction:
+    # Class Property (ใช้ร่วมกันทุก Object)
+    currency = "THB"
+
+    def __init__(self, title, amount):
+        # Instance Property (แยกอิสระของใครของมัน)
+        self.title = title
+        self.amount = amount
+
+t1 = Transaction("กาแฟ", 60)
+t2 = Transaction("ค่ารถ", 45)
+
+print(t1.currency, t2.currency)  # THB THB
+Transaction.currency = "USD"     # เปลี่ยนที่คลาส -> เปลี่ยนทุกตัว!
+print(t1.currency, t2.currency)  # USD USD
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>จำง่ายๆ</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li><b>Class Property:</b> ประกาศไว้นอก <code>__init__</code> → ค่ากลางที่ใช้ร่วมกัน เช่น สกุลเงิน, อัตราภาษี</li>
+      <li><b>Instance Property:</b> ประกาศด้วย <code>self.xxx</code> → ค่าเฉพาะตัวของ Object นั้นๆ</li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · Class Methods</span>
+
+# 3 ประเภทของ Methods ใน Class
+
+```python
+class Wallet:
+    bank_name = "PyBank"
+
+    def __init__(self, balance):
+        self.balance = balance
+
+    # 1. Instance Method (ใช้ self -> ยุ่งกับข้อมูลของ Object)
+    def deposit(self, amount):
+        self.balance += amount
+
+    # 2. Class Method (ใช้ cls -> ยุ่งกับข้อมูลระดับ Class)
+    @classmethod
+    def change_bank(cls, new_name):
+        cls.bank_name = new_name
+
+    # 3. Static Method (ฟังก์ชันช่วย ไม่ใช้ทั้ง self และ cls)
+    @staticmethod
+    def is_valid_amount(amount):
+        return amount > 0
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-2.5 text-xs">
+  <div class="card">
+    <b>1. Instance Method</b> (ใช้บ่อยสุด 90%)<br>
+    รับ <code>self</code> เพื่ออ่าน/แก้ค่าใน Object เช่น <code>w.deposit(500)</code>
+  </div>
+  <div class="card-blue">
+    <b>2. <code>@classmethod</code></b><br>
+    รับ <code>cls</code> แทน <code>self</code> ไว้แก้ Class Property หรือสร้าง Object แบบพิเศษ เช่น <code>Wallet.change_bank("NewBank")</code>
+  </div>
+  <div class="card-green">
+    <b>3. <code>@staticmethod</code></b><br>
+    ฟังก์ชันช่วยคำนวณ/ตรวจสอบที่อยู่ในกลุ่มคลาสเดียวกัน เช่น <code>Wallet.is_valid_amount(100)</code>
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 11 · Magic Methods</span>
+
+# Magic Methods (`__str__`, `__len__`, `__add__`)
+
+Method ที่ขึ้นต้น-ลงท้ายด้วย `__` (Dunder) ช่วยให้ Object ของเราทำงานร่วมกับคำสั่งพื้นฐานของ Python ได้!
+
+```python
+class Transaction:
+    def __init__(self, title, amount):
+        self.title = title
+        self.amount = amount
+
+    # กำหนดหน้าตาตอนสั่ง print(t1)
+    def __str__(self):
+        return f"{self.title} ({self.amount:,.2f} บาท)"
+
+    # กำหนดพฤติกรรมตอนเอา Object มาบวกกัน (t1 + t2)
+    def __add__(self, other):
+        return self.amount + other.amount
+
+t1 = Transaction("กาแฟ", 60)
+t2 = Transaction("ขนม", 40)
+print(t1)       # กาแฟ (60.00 บาท)
+print(t1 + t2)  # 100
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>Magic Methods ที่เจอบ่อยที่สุด</b>
+    <ul class="mt-1 text-xs font-mono space-y-1 text-gray-700">
+      <li><code>__init__</code> — ทำงานตอนสร้าง Object</li>
+      <li><code>__str__</code> — ทำงานตอนสั่ง <code>print(obj)</code></li>
+      <li><code>__len__</code> — ทำงานตอนสั่ง <code>len(obj)</code></li>
+      <li><code>__eq__</code> — ทำงานตอนเทียบ <code>obj1 == obj2</code></li>
+      <li><code>__add__</code> — ทำงานตอนบวก <code>obj1 + obj2</code></li>
+    </ul>
+  </div>
+  <div class="card-amber text-xs">
+    ถ้าไม่เขียน <code>__str__</code> เวลาสั่ง <code>print(t1)</code> จะได้ข้อความแปลกๆ เช่น <code>&lt;Transaction object at 0x01F...&gt;</code>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 11</span>
+
+# หากต้องการให้คำสั่ง `print(t1)` แสดงข้อความสวยๆ แทน `<Transaction object at 0x...>` ต้องเขียน Magic Method ชื่ออะไรในคลาส?
+
+<div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
+  <div class="card"><b>ก.</b> <code>__init__(self)</code></div>
+  <div class="card"><b>ข.</b> <code>__print__(self)</code></div>
+  <div class="card"><b>ค.</b> <code>__str__(self)</code></div>
+  <div class="card"><b>ง.</b> <code>__show__(self)</code></div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ค (<code>__str__(self)</code>)!</b> Python จะเรียก <code>__str__</code> อัตโนมัติทุกครั้งที่ส่ง Object เข้า <code>print()</code> หรือ <code>str()</code> ครับ
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-blue">Part 12</span>
+
+# เสาหลัก OOP ขั้นต่อยอด
+
+รู้จัก `Inheritance` (สืบทอด), `Polymorphism` (หลายรูปแบบ), `Encapsulation` (ปกป้องข้อมูล) และ `Inner Classes`
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 12 · Inheritance</span>
+
+# การสืบทอดคลาส (`Inheritance`)
+
+สร้าง **คลาสลูก (Child)** ที่รับคุณสมบัติทั้งหมดมาจาก **คลาสแม่ (Parent)** แล้วเพิ่มเฉพาะส่วนที่ต่างกัน
+
+```python
+# คลาสแม่ (Parent)
+class Transaction:
+    def __init__(self, title, amount):
+        self.title = title
+        self.amount = amount
+
+# คลาสลูก (Child) สืบทอดจาก Transaction
+class Expense(Transaction):
+    def __init__(self, title, amount, category):
+        super().__init__(title, amount)  # เรียก __init__ ของแม่
+        self.category = category         # เพิ่มคุณสมบัติเฉพาะลูก
+
+e1 = Expense("กาแฟ", 60, "อาหาร")
+print(f"[{e1.category}] {e1.title}: -{e1.amount} บาท")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>ประโยชน์ของ Inheritance</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li>ไม่ต้องเขียนโค้ดซ้ำ (Reuse โค้ดจากคลาสแม่ได้ทันที)</li>
+      <li>ใช้ <code>super()</code> เพื่อเรียกใช้ Method ของคลาสแม่</li>
+    </ul>
+  </div>
+  <div class="card-blue text-xs">
+    ตัวอย่างในชีวิตจริง: คลาสแม่ <code>Transaction</code> → แตกเป็นคลาสลูก <code>Income</code> (รายรับ) และ <code>Expense</code> (รายจ่าย)
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 12 · Polymorphism</span>
+
+# การทำงานหลายรูปแบบ (`Polymorphism`)
+
+Object ต่างคลาสกันสามารถมี **Method ชื่อเดียวกัน** แต่ให้ผลลัพธ์ต่างกันตามชนิดของมัน!
+
+```python
+class Income:
+    def __init__(self, amount):
+        self.amount = amount
+    def signed_amount(self):
+        return +self.amount
+
+class Expense:
+    def __init__(self, amount):
+        self.amount = amount
+    def signed_amount(self):
+        return -self.amount
+
+# วนลูปเรียก .signed_amount() เหมือนกันหมดไม่ต้องเช็ก if!
+items = [Income(25000), Expense(60), Expense(120)]
+balance = sum(item.signed_amount() for item in items)
+print(f"ยอดคงเหลือ: {balance:,.2f} บาท")  # 24,820.00 บาท
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-green">
+    <b>ข้อดีของ Polymorphism</b><br>
+    โค้ดคนเรียกใช้งานสั้นและสะอาดมาก แค่เรียก <code>item.signed_amount()</code> เหมือนกันทุกตัว ไม่ต้องเขียน <code>if type == "income" ... elif ...</code> ซ้ำๆ หลายที่!
+  </div>
+  <div class="card text-xs">
+    แม้แต่คำสั่งพื้นฐานอย่าง <code>len()</code> ก็เป็น Polymorphism — ใช้ได้ทั้งกับ <code>str</code>, <code>list</code> และ <code>dict</code>!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 12 · Encapsulation</span>
+
+# ปกป้องข้อมูลภายใน (`Encapsulation`)
+
+ซ่อนข้อมูลสำคัญด้วย `__` (Private) แล้วควบคุมการอ่าน/แก้ไขผ่าน Method หรือ `@property` เพื่อกันข้อมูลผิดพลาด
+
+```python
+class Wallet:
+    def __init__(self, balance):
+        self.__balance = balance  # Private: ห้ามแก้ตรงๆ จากข้างนอก
+
+    def get_balance(self):
+        return self.__balance
+
+    def withdraw(self, amount):
+        if amount <= 0 or amount > self.__balance:
+            print("❌ ยอดถอนไม่ถูกต้อง")
+            return
+        self.__balance -= amount
+
+w = Wallet(1000)
+w.withdraw(200)
+print(w.get_balance())  # 800
+# print(w.__balance)    # Error! เข้าถึงตรงๆ ไม่ได้
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>ระดับการเข้าถึงใน Python</b>
+    <ul class="mt-1 text-xs font-mono space-y-1.5 text-gray-700">
+      <li><code>name</code> — Public (เข้าถึงได้ทั่วไป)</li>
+      <li><code>_name</code> — Protected (เตือนว่าใช้ภายในคลาส/ลูก)</li>
+      <li><code>__name</code> — Private (ซ่อนไว้ ห้ามเข้าถึงตรงๆ)</li>
+    </ul>
+  </div>
+  <div class="card-amber text-xs">
+    💡 การห่อหุ้มข้อมูลช่วยกันไม่ให้โค้ดส่วนอื่นเผลอแก้ <code>balance = -9999</code> โดยไม่ผ่านการตรวจสอบเงื่อนไข!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 12 · Inner Classes</span>
+
+# คลาสซ้อนในคลาส (`Inner Classes`)
+
+สร้างคลาสย่อยไว้ข้างในคลาสหลัก เมื่อคลาสย่อยนั้นมีความหมายเฉพาะตอนอยู่คู่กับคลาสหลักเท่านั้น
+
+```python
+class ExpenseApp:
+    def __init__(self, owner):
+        self.owner = owner
+        self.config = self.Settings("THB", "expenses.json")
+
+    # Inner Class: การตั้งค่าเฉพาะของ ExpenseApp
+    class Settings:
+        def __init__(self, currency, filename):
+            self.currency = currency
+            self.filename = filename
+
+app = ExpenseApp("สมชาย")
+print(app.owner)            # สมชาย
+print(app.config.currency)  # THB
+print(app.config.filename)  # expenses.json
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>เมื่อไหร่ควรใช้ Inner Class?</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li>จัดกลุ่มคลาสย่อยที่ใช้เฉพาะกับคลาสแม่ ไม่ให้ชื่อไปรกข้างนอก</li>
+      <li>เช่น <code>Car.Engine</code>, <code>App.Settings</code>, <code>Order.Item</code></li>
+    </ul>
+  </div>
+  <div class="card-blue text-xs">
+    ถ้าคลาสย่อยนั้นต้องถูกเรียกใช้จากหลายที่ทั่วโปรเจกต์ แยกออกมาเป็นคลาสปกติจะอ่านง่ายกว่าครับ
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 12</span>
+
+# ในคลาสลูก `class Expense(Transaction):` คำสั่งใดใช้เรียก `__init__` ของคลาสแม่ `Transaction`?
+
+<div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
+  <div class="card"><b>ก.</b> <code>parent.__init__(...)</code></div>
+  <div class="card"><b>ข.</b> <code>super().__init__(...)</code></div>
+  <div class="card"><b>ค.</b> <code>self.__parent__(...)</code></div>
+  <div class="card"><b>ง.</b> <code>base().__init__(...)</code></div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ข (<code>super().__init__(...)</code>)!</b> ในภาษา Python ใช้ฟังก์ชัน <code>super()</code> เพื่ออ้างอิงและเรียก Method ของคลาสแม่ครับ
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-green">Part 13</span>
+
+# Mini-Project v3: อัปเกรดเป็น OOP ด้วย AI
+
+เปลี่ยน `expense_tracker.py` จากสไตล์ฟังก์ชัน เป็นโครงสร้าง Class แบบมืออาชีพด้วย ChatGPT / Gemini / Claude
+
+---
+layout: default
+---
+
+<span class="badge badge-green">Part 13 · Workshop รอบที่ 3</span>
+
+# โจทย์ลงมือทำ: Refactor `expense_tracker.py` เป็น OOP!
+
+ใช้ความรู้ OOP ที่เรียนมาในรอบที่ 3 ออกแบบโครงสร้าง แล้วสั่ง **ChatGPT / Gemini / Claude** ช่วยแปลงโค้ดให้สะอาดขึ้น:
+
+<div class="grid grid-cols-3 gap-3 mt-3">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">1. <code>class Transaction</code></div>
+    <p class="text-xs text-gray-600">เก็บ <code>title</code>, <code>amount</code>, <code>category</code>, <code>date</code> พร้อม <code>__str__</code> แสดงผลสวยๆ และดักยอดติดลบ</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">2. <code>Income</code> / <code>Expense</code></div>
+    <p class="text-xs text-gray-600">สืบทอดจาก <code>Transaction</code> พร้อม Method <code>signed_amount()</code> แบบ Polymorphism</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">3. <code>class ExpenseTracker</code></div>
+    <p class="text-xs text-gray-700">ห่อหุ้มรายการทั้งหมดไว้ใน <code>self.__records</code> มี Method <code>add()</code>, <code>summary()</code>, <code>save()</code>, <code>load()</code></p>
+  </div>
+</div>
+
+<div class="prompt-box mt-3 text-xs">
+  <b>ตัวอย่าง Prompt:</b> "นี่คือโค้ด <code>expense_tracker.py</code> เวอร์ชันเดิมของฉัน [วางโค้ด] ช่วย Refactor เป็นโครงสร้าง OOP โดยมี <code>class Transaction</code> (มี <code>__str__</code>), คลาสลูก <code>Income</code> และ <code>Expense</code> (มี <code>signed_amount()</code>), และ <code>class ExpenseTracker</code> ที่ใช้ Encapsulation (<code>__records</code>) เก็บและเซฟลง JSON พร้อมคอมเมนต์ภาษาไทยอธิบายทุกส่วน"
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-green">Wrap Up · จบครบทั้ง 3 รอบ</span>
+
+# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI &amp; OOP แล้ว 🎉
+
+<div class="grid grid-cols-3 gap-3.5 mt-5 text-left">
+  <div class="card">
+    <div class="font-bold text-blue-600 mb-1">รอบที่ 1 (พื้นฐานแกนหลัก)</div>
+    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และการใช้ AI ช่วยเขียน-แก้โค้ด</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-purple-600 mb-1">รอบที่ 2 (ระดับใช้งานจริง)</div>
+    <p class="text-xs text-gray-600">Tuples/Sets/None, String Slicing, match/case, Try/Except, Modules, Dates, RegEx, PIP &amp; venv</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">รอบที่ 3 (Python Classes &amp; OOP)</div>
+    <p class="text-xs text-gray-700">Class/Object, <code>__init__</code>, <code>self</code>, Properties, Methods, Magic Methods, Inheritance, Polymorphism, Encapsulation, Inner Classes</p>
+  </div>
+</div>
+
+<div class="mt-6 text-sm text-gray-500">
+  ลองทำ <b>Post-test</b> เทียบคะแนนกับตอนเริ่มต้น · ขอบคุณทุกคนที่ร่วมเดินทางกันครบทั้ง 3 รอบครับ!
 </div>
