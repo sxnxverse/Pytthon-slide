@@ -18,7 +18,7 @@ layout: intro
 จากไม่เคยเขียนโค้ดเลย สู่การเขียน Python และใช้ AI ช่วยสร้างโปรแกรมจริง
 
 <div class="pt-8 text-sm text-gray-500">
-  เวิร์กชอป 3 รอบ (รอบละ 3 ชั่วโมง) · ตั้งแต่พื้นฐานจนถึง OOP &amp; AI<br>
+  เวิร์กชอป 4 รอบ · ตั้งแต่พื้นฐาน Python จนถึง OOP, File Handling &amp; AI<br>
   ผู้สอน: [ระบุชื่อผู้สอน] · วันที่: [ระบุวันที่]
 </div>
 
@@ -2690,9 +2690,9 @@ layout: center
 class: text-center
 ---
 
-<span class="badge badge-green">Wrap Up · จบครบทั้ง 3 รอบ</span>
+<span class="badge badge-green">Wrap Up · รอบที่ 3</span>
 
-# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI &amp; OOP แล้ว 🎉
+# ยินดีด้วย! จบรอบที่ 3 (Python Classes &amp; OOP) แล้ว 🎉
 
 <div class="grid grid-cols-3 gap-3.5 mt-5 text-left">
   <div class="card">
@@ -2710,5 +2710,277 @@ class: text-center
 </div>
 
 <div class="mt-6 text-sm text-gray-500">
-  ลองทำ <b>Post-test</b> เทียบคะแนนกับตอนเริ่มต้น · ขอบคุณทุกคนที่ร่วมเดินทางกันครบทั้ง 3 รอบครับ!
+  คำถามเพิ่มเติมของรอบที่ 3? ถามได้เลยครับ · แล้วพบกันใหม่รอบที่ 4 (File Handling)!
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">⏸️ หน้าคั่นระหว่างรอบ</span>
+
+# สิ้นสุดเนื้อหารอบที่ 3 (3 ชั่วโมง)
+
+<div class="card-amber max-w-xl mx-auto mt-5 text-sm">
+  <b>สำหรับผู้สอน / ผู้เรียน:</b> หยุดสไลด์วันนี้ไว้ที่หน้านี้ได้เลยครับ<br>
+  เลื่อนสไลด์หน้าถัดไปเมื่อเริ่มเรียน <b>รอบที่ 4 (วันต่อไป · Python File Handling)</b>
+</div>
+
+<div class="grid grid-cols-2 gap-3 max-w-xl mx-auto mt-5 text-xs text-gray-600">
+  <div class="card"><b>Part 14 · File Handling</b><br>Open, Read, Write/Create &amp; Delete Files</div>
+  <div class="card-green"><b>Part 15 · File Automation + AI</b><br>สร้างสคริปต์จัดการไฟล์อัตโนมัติอย่างปลอดภัย</div>
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-purple">รอบที่ 4 · วันต่อไป</span>
+
+# Python File Handling
+
+อ่าน เขียน สร้าง และลบไฟล์ในเครื่องอย่างเป็นระบบและปลอดภัย พร้อมต่อยอดทำระบบจัดการไฟล์อัตโนมัติด้วย AI
+
+---
+layout: default
+---
+
+<span class="badge badge-purple">รอบที่ 4 · Roadmap</span>
+
+# เส้นทางการเรียนรู้ — รอบที่ 4 (File Handling)
+
+<div class="grid grid-cols-2 gap-4 mt-5">
+  <div class="card">
+    <div class="font-bold text-blue-600 mb-1">Part 14 · จัดการไฟล์ครบวงจร (4 หัวข้อ + Quiz)</div>
+    <p class="text-sm text-gray-600">Python File Handling (โหมดเปิดไฟล์), Read Files, Write/Create Files และ Delete Files อย่างปลอดภัย</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">Part 15 · Workshop จัดการไฟล์ด้วย AI</div>
+    <p class="text-sm text-gray-700">ใช้ ChatGPT / Gemini / Claude สร้างสคริปต์รวมไฟล์/จัดระเบียบโฟลเดอร์ พร้อมเทคนิค <b>Dry-Run</b> ก่อนลบไฟล์จริง</p>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge">Part 14 · Python File Handling</span>
+
+# พื้นฐานการจัดการไฟล์ด้วย `open()`
+
+Python ใช้ฟังก์ชัน `open(ชื่อไฟล์, โหมด)` เป็นประตูหลักในการเปิดไฟล์ โดยมี **4 โหมดสำคัญ**:
+
+| โหมด | ชื่อเต็ม | พฤติกรรม |
+| :---: | :--- | :--- |
+| `"r"` | **Read** (ค่าเริ่มต้น) | เปิดเพื่ออ่านอย่างเดียว — **Error ถ้าไม่มีไฟล์** |
+| `"a"` | **Append** | เปิดเพื่อเขียนต่อท้าย — **สร้างไฟล์ใหม่ให้ถ้ายังไม่มี** |
+| `"w"` | **Write** | เปิดเพื่อเขียนทับทั้งหมด — **สร้างใหม่ หรือล้างของเดิมทิ้ง!** |
+| `"x"` | **Create** | สร้างไฟล์ใหม่เท่านั้น — **Error ถ้ามีไฟล์ชื่อนี้อยู่แล้ว** |
+
+<div class="card-blue mt-3 text-xs">
+  💡 <b>Best Practice:</b> ใช้ <code>with open("data.txt", "r", encoding="utf-8") as f:</code> เสมอ เพื่อให้ Python <b>ปิดไฟล์ให้อัตโนมัติ</b> แม้เกิด Error และรองรับภาษาไทยครบ 100% (โหมดเสริม: <code>"t"</code> ข้อความ / <code>"b"</code> ไฟล์ไบนารี เช่น รูปภาพ)
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 14 · Python Read Files</span>
+
+# การอ่านไฟล์ (`Read Files`)
+
+เลือกวิธีอ่านให้เหมาะกับขนาดไฟล์:
+
+```python
+# 1. อ่านทั้งไฟล์รวดเดียว (เหมาะกับไฟล์เล็ก)
+with open("notes.txt", "r", encoding="utf-8") as f:
+    text = f.read()
+    print(text)
+
+# 2. อ่านทีละบรรทัดด้วยลูป for (ประหยัด RAM เหมาะกับไฟล์ใหญ่!)
+with open("notes.txt", "r", encoding="utf-8") as f:
+    for line_no, line in enumerate(f, 1):
+        print(f"บรรทัด {line_no}: {line.strip()}")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>คำสั่งอ่านไฟล์ที่ใช้บ่อย</b>
+    <ul class="mt-1 text-xs font-mono space-y-1.5 text-gray-700">
+      <li><code>f.read()</code> — อ่านทั้งหมดเป็นข้อความเดียว</li>
+      <li><code>f.read(10)</code> — อ่านแค่ 10 ตัวอักษรแรก</li>
+      <li><code>f.readline()</code> — อ่านทีละ 1 บรรทัด</li>
+      <li><code>f.readlines()</code> — อ่านทุกบรรทัดเป็น <code>list</code></li>
+    </ul>
+  </div>
+  <div class="card-green text-xs">
+    💡 <b>ทริค:</b> ใช้ <code>line.strip()</code> เสมอเวลาวนลูปอ่านไฟล์ เพื่อตัดสัญลักษณ์ขึ้นบรรทัดใหม่ (<code>\n</code>) ที่ติดท้ายบรรทัดออก!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 14 · Python Write / Create Files</span>
+
+# การเขียนและสร้างไฟล์ (`Write / Create`)
+
+แยกให้ชัดระหว่าง **"เขียนต่อท้าย (`a`)"**, **"เขียนทับ (`w`)"** และ **"สร้างใหม่เท่านั้น (`x`)"**:
+
+```python
+# 1. โหมด "w" — เขียนทับใหม่ทั้งหมด (ข้อมูลเก่าหาย!)
+with open("log.txt", "w", encoding="utf-8") as f:
+    f.write("=== บันทึกการทำงาน ===\n")
+
+# 2. โหมด "a" — เขียนต่อท้ายไฟล์เดิม (ข้อมูลเก่าอยู่ครบ)
+with open("log.txt", "a", encoding="utf-8") as f:
+    f.write("09:00 เริ่มเปิดโปรแกรม\n")
+
+# 3. โหมด "x" — สร้างไฟล์ใหม่ (กันเผลอเขียนทับไฟล์ที่มีอยู่แล้ว)
+try:
+    with open("report.txt", "x", encoding="utf-8") as f:
+        f.write("รายงานฉบับใหม่\n")
+except FileExistsError:
+    print("⚠️ มีไฟล์ report.txt อยู่แล้ว ไม่เขียนทับ!")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-red">
+    <b>⚠️ ระวังโหมด <code>"w"</code>!</b><br>
+    ถ้าเปิดไฟล์ที่มีข้อมูลสำคัญอยู่แล้วด้วยโหมด <code>"w"</code> ข้อมูลเดิมจะถูกล้างเป็นไฟล์ว่างทันที!
+  </div>
+  <div class="card-blue text-xs">
+    <b>เลือกใช้อะไรดี?</b><br>
+    • เก็บประวัติ/Log เพิ่มเรื่อยๆ → <code>"a"</code><br>
+    • บันทึกข้อมูลทั้งก้อนทับใหม่ (เช่น JSON) → <code>"w"</code><br>
+    • สร้างรายงานใหม่ห้ามทับของเดิม → <code>"x"</code>
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 14 · Python Delete Files</span>
+
+# การลบไฟล์และโฟลเดอร์ (`Delete Files`)
+
+ใช้โมดูลมาตรฐาน `os` และควรเช็กก่อนทุกครั้งว่าไฟล์มีอยู่จริงหรือไม่ เพื่อกัน `FileNotFoundError`:
+
+```python
+import os
+
+file_path = "temp_backup.txt"
+
+# 1. เช็กก่อนลบเสมอ
+if os.path.exists(file_path):
+    os.remove(file_path)
+    print(f"🗑️ ลบไฟล์ {file_path} เรียบร้อย")
+else:
+    print("ไม่พบไฟล์ที่ต้องการลบ")
+
+# 2. ลบโฟลเดอร์ (ลบได้เฉพาะโฟลเดอร์ที่ "ว่างเปล่า" เท่านั้น)
+if os.path.exists("empty_folder"):
+    os.rmdir("empty_folder")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-red">
+    <b>🚨 คำเตือนสำคัญมาก!</b><br>
+    <code>os.remove()</code> ลบไฟล์ <b>ถาวรทันที</b> — <b>ไม่ลง Recycle Bin / Trash</b> กู้คืนไม่ได้!
+  </div>
+  <div class="card-amber text-xs">
+    <b>กฎปลอดภัยก่อนสั่งลบไฟล์ด้วยโค้ด:</b><br>
+    1) ลอง <code>print(file_path)</code> ดูก่อน (Dry-Run) แทน <code>os.remove()</code><br>
+    2) ทดสอบในโฟลเดอร์จำลอง (<code>test_folder</code>) เสมอ<br>
+    3) อ่านโค้ดที่ AI เขียนให้ละเอียดทุกครั้งก่อนรัน!
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 14</span>
+
+# ต้องการเพิ่มข้อความบันทึกต่อท้ายไฟล์ `history.txt` โดยไม่ให้ข้อมูลเดิมหาย ควรเปิดไฟล์ด้วยโหมดใด?
+
+<div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
+  <div class="card"><b>ก.</b> <code>"r"</code> (Read)</div>
+  <div class="card"><b>ข.</b> <code>"w"</code> (Write)</div>
+  <div class="card"><b>ค.</b> <code>"a"</code> (Append)</div>
+  <div class="card"><b>ง.</b> <code>"x"</code> (Create)</div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ค (<code>"a"</code> — Append)!</b> โหมด <code>"a"</code> จะเขียนข้อมูลต่อท้ายไฟล์เดิมโดยเก็บของเก่าไว้ครบ (ส่วน <code>"w"</code> จะล้างข้อมูลเดิมทิ้งทั้งหมดครับ)
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-green">Part 15 · File Automation + AI</span>
+
+# Workshop: ใช้ AI ช่วยสร้างสคริปต์จัดการไฟล์อัตโนมัติ
+
+ลองเลือกโจทย์งานออฟฟิศที่เจอบ่อย แล้วสั่ง **ChatGPT / Gemini / Claude** ช่วยเขียนสคริปต์ Python (เน้น **Dry-Run** ก่อนเสมอ!):
+
+<div class="grid grid-cols-3 gap-3 mt-3">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">1. รวมไฟล์ข้อความ</div>
+    <p class="text-xs text-gray-600">อ่านไฟล์ <code>.txt</code> ทุกไฟล์ในโฟลเดอร์มารวมเป็นไฟล์สรุปไฟล์เดียว (<code>merged.txt</code>) พร้อมคั่นชื่อไฟล์</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">2. จัดระเบียบไฟล์อัตโนมัติ</div>
+    <p class="text-xs text-gray-600">แยกไฟล์ในโฟลเดอร์ <code>Downloads</code> ตามนามสกุล เช่น รูปภาพ, PDF, Excel เข้าโฟลเดอร์ย่อย</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">3. ล้างไฟล์ชั่วคราวแบบปลอดภัย</div>
+    <p class="text-xs text-gray-700">หาไฟล์ <code>.tmp</code> ทั้งหมดแล้วแสดงรายชื่อให้ผู้ใช้ยืนยัน (<code>y/n</code>) ก่อนลบด้วย <code>os.remove()</code></p>
+  </div>
+</div>
+
+<div class="prompt-box mt-3 text-xs">
+  <b>ตัวอย่าง Prompt ปลอดภัย:</b> "ช่วยเขียนสคริปต์ Python ใช้โมดูลมาตรฐาน (<code>os</code>) สำหรับหาไฟล์ <code>.tmp</code> ในโฟลเดอร์ <code>test_files</code> ให้พิมพ์รายชื่อไฟล์ทั้งหมดออกมาดูก่อน และถามยืนยัน <code>y/n</code> จากผู้ใช้ก่อนลบด้วย <code>os.remove()</code> พร้อมคอมเมนต์ภาษาไทย"
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-green">Wrap Up · จบครบทั้ง 4 รอบ</span>
+
+# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI ครบทุกส่วนแล้ว 🎉
+
+<div class="grid grid-cols-4 gap-3 mt-5 text-left">
+  <div class="card">
+    <div class="font-bold text-blue-600 mb-1">รอบที่ 1</div>
+    <p class="text-xs text-gray-600">พื้นฐานแกนหลัก, ตัวแปร, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON &amp; AI Prompting</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-purple-600 mb-1">รอบที่ 2</div>
+    <p class="text-xs text-gray-600">Tuples/Sets/None, String Slicing, match/case, Try/Except, Modules, Dates, RegEx, PIP &amp; venv</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">รอบที่ 3</div>
+    <p class="text-xs text-gray-600">Python Classes &amp; OOP ครบทั้ง 11 หัวข้อ + Refactor โปรเจกต์เป็น OOP</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">รอบที่ 4</div>
+    <p class="text-xs text-gray-700">File Handling (Open, Read, Write/Create, Delete) &amp; File Automation อย่างปลอดภัยด้วย AI</p>
+  </div>
+</div>
+
+<div class="mt-6 text-sm text-gray-500">
+  อย่าลืมทำ <b>Post-test</b> เทียบคะแนนกับตอนเริ่มต้น · ขอบคุณทุกคนที่ร่วมเดินทางกันจนจบหลักสูตรครับ!
 </div>
