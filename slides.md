@@ -18,7 +18,7 @@ layout: intro
 จากไม่เคยเขียนโค้ดเลย สู่การเขียน Python และใช้ AI ช่วยสร้างโปรแกรมจริง
 
 <div class="pt-8 text-sm text-gray-500">
-  เวิร์กชอปครึ่งวัน (3 ชั่วโมง) · สำหรับมือใหม่สนิท<br>
+  เวิร์กชอป 2 รอบ (รอบละ 3 ชั่วโมง) · สำหรับมือใหม่สนิท<br>
   ผู้สอน: [ระบุชื่อผู้สอน] · วันที่: [ระบุวันที่]
 </div>
 
@@ -26,11 +26,11 @@ layout: intro
 layout: default
 ---
 
-<span class="badge">Roadmap · 3 ชั่วโมง</span>
+<span class="badge">รอบที่ 1 · Roadmap (3 ชั่วโมง)</span>
 
-# เส้นทางการเรียนรู้วันนี้
+# เส้นทางการเรียนรู้ — รอบที่ 1
 
-<div class="grid grid-cols-2 gap-4 mt-5">
+<div class="grid grid-cols-2 gap-3 mt-3">
   <div class="card">
     <div class="font-bold text-blue-600">Part 1 · เตรียมเครื่อง (25 นาที)</div>
     <div class="text-sm text-gray-600 mt-1">ทำไมต้อง Python, ติดตั้ง Python + VS Code, รันไฟล์ <code>.py</code> แรกใน Terminal</div>
@@ -52,9 +52,13 @@ layout: default
     <div class="text-sm text-gray-700 mt-1">ใช้ ChatGPT / Gemini / Claude เขียน อธิบาย และแก้บั๊กอย่างมืออาชีพ + Quiz</div>
   </div>
   <div class="card-green">
-    <div class="font-bold text-green-700">Part 6 · Mini-Project (35 นาที)</div>
+    <div class="font-bold text-green-700">Part 6 · Mini-Project v1 (35 นาที)</div>
     <div class="text-sm text-gray-700 mt-1">สร้างโปรแกรมบันทึกรายรับ-รายจ่าย แล้วใช้ AI ช่วยต่อยอดฟีเจอร์จริง</div>
   </div>
+</div>
+
+<div class="card-amber mt-3 text-xs text-center">
+  📌 <b>จบรอบที่ 1 จะมีหน้าคั่นชัดเจน</b> · เลื่อนต่อหน้าถัดไปสำหรับเนื้อหา <b>รอบที่ 2 (วันต่อไป · 3 ชม.)</b>
 </div>
 
 ---
@@ -1435,13 +1439,13 @@ layout: center
 class: text-center
 ---
 
-<span class="badge badge-green">Wrap Up</span>
+<span class="badge badge-green">Wrap Up · รอบที่ 1</span>
 
-# ยินดีด้วย! วันนี้คุณก้าวข้ามศูนย์แล้ว 🎉
+# ยินดีด้วย! จบรอบที่ 1 แล้ว 🎉
 
-<div class="grid grid-cols-3 gap-4 mt-6 text-left">
+<div class="grid grid-cols-3 gap-4 mt-5 text-left">
   <div class="card">
-    <div class="font-bold text-blue-600 mb-1">สิ่งที่คุณทำได้วันนี้</div>
+    <div class="font-bold text-blue-600 mb-1">สิ่งที่คุณทำได้ในรอบที่ 1</div>
     <p class="text-xs text-gray-600">ติดตั้ง Python + VS Code, เขียนตัวแปร เงื่อนไข ลูป ลิสต์ ดิกชันนารี ฟังก์ชัน และเซฟไฟล์ JSON</p>
   </div>
   <div class="card">
@@ -1449,11 +1453,634 @@ class: text-center
     <p class="text-xs text-gray-600">รู้วิธีสั่ง ChatGPT / Gemini / Claude ให้ช่วยเขียน อธิบาย และแก้บั๊กโค้ด Python อย่างปลอดภัย</p>
   </div>
   <div class="card">
-    <div class="font-bold text-green-600 mb-1">ก้าวต่อไปที่แนะนำ</div>
-    <p class="text-xs text-gray-600">ลองคิดโจทย์เล็กๆ ในงานประจำวัน (เช่น จัดไฟล์, รวม Excel) แล้วใช้ Python + AI ช่วยทำจริง!</p>
+    <div class="font-bold text-green-600 mb-1">พร้อมลุยต่อรอบที่ 2</div>
+    <p class="text-xs text-gray-600">วันต่อไปเราจะอัปเกรดโปรแกรมให้กัน Error ได้ ใช้ วันที่/โมดูล และติดตั้ง Library ภายนอกด้วย <code>pip</code>!</p>
   </div>
 </div>
 
-<div class="mt-8 text-sm text-gray-500">
-  คำถามเพิ่มเติม? ถามได้เลยครับ · ขอบคุณที่ร่วมเวิร์กชอปวันนี้!
+<div class="mt-6 text-sm text-gray-500">
+  คำถามเพิ่มเติมของรอบที่ 1? ถามได้เลยครับ · แล้วพบกันใหม่รอบถัดไป!
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">⏸️ หน้าคั่นระหว่างรอบ</span>
+
+# สิ้นสุดเนื้อหารอบที่ 1 (3 ชั่วโมง)
+
+<div class="card-amber max-w-xl mx-auto mt-5 text-sm">
+  <b>สำหรับผู้สอน / ผู้เรียน:</b> หยุดสไลด์วันนี้ไว้ที่หน้านี้ได้เลยครับ<br>
+  เลื่อนสไลด์หน้าถัดไปเมื่อเริ่มเรียน <b>รอบที่ 2 (วันต่อไป · 3 ชั่วโมง)</b>
+</div>
+
+<div class="grid grid-cols-4 gap-2.5 max-w-2xl mx-auto mt-5 text-xs text-gray-600">
+  <div class="card"><b>Part 7</b><br>Tuples, Sets, None &amp; Match</div>
+  <div class="card"><b>Part 8</b><br>Try...Except &amp; Modules</div>
+  <div class="card"><b>Part 9</b><br>PIP &amp; VirtualEnv</div>
+  <div class="card-green"><b>Part 10</b><br>Mini-Project v2</div>
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-purple">รอบที่ 2 · วันต่อไป (3 ชั่วโมง)</span>
+
+# Python ระดับใช้งานจริง &amp; ต่อยอดด้วย AI
+
+เติมหัวข้อสำคัญที่คนเขียน Python ต้องรู้ เพื่อสร้างโปรแกรมที่เสถียรและใช้งานได้จริงในงานประจำวัน
+
+---
+layout: default
+---
+
+<span class="badge badge-purple">รอบที่ 2 · Roadmap (3 ชั่วโมง)</span>
+
+# เส้นทางการเรียนรู้ — รอบที่ 2
+
+<div class="grid grid-cols-2 gap-3.5 mt-4">
+  <div class="card">
+    <div class="font-bold text-blue-600">Part 7 · ข้อมูล &amp; เงื่อนไขเพิ่มเติม (45 นาที)</div>
+    <div class="text-sm text-gray-600 mt-1"><code>tuple</code>, <code>set</code>, <code>None</code>, String/List Slicing, <code>match / case</code> + Quiz</div>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-600">Part 8 · กันโปรแกรมพัง &amp; โมดูลมาตรฐาน (50 นาที)</div>
+    <div class="text-sm text-gray-600 mt-1"><code>try / except</code>, <code>Modules</code>, <code>datetime</code>, <code>math</code>, <code>RegEx</code> + Quiz</div>
+  </div>
+  <div class="card-blue">
+    <div class="font-bold text-blue-700">Part 9 · Library ภายนอก (35 นาที)</div>
+    <div class="text-sm text-gray-700 mt-1">ติดตั้งแพ็กเกจด้วย <code>pip</code> และแยกโปรเจกต์ด้วย <code>VirtualEnv (.venv)</code> + Quiz</div>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700">Part 10 · Mini-Project v2 (50 นาที)</div>
+    <div class="text-sm text-gray-700 mt-1">อัปเกรด <code>expense_tracker.py</code> ให้กันพัง ลงวันที่อัตโนมัติ และ Export Excel ด้วย AI</div>
+  </div>
+</div>
+
+---
+layout: section
+---
+
+<span class="badge">Part 7</span>
+
+# ข้อมูล &amp; เงื่อนไขเพิ่มเติมที่ต้องรู้
+
+รู้จัก `Tuples`, `Sets`, `None`, เทคนิคจัดการข้อความ/ลิสต์ และ `match / case`
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 7 · Tuples &amp; Sets</span>
+
+# `Tuple` (ห้ามแก้) และ `Set` (ไม่ซ้ำ)
+
+นอกจาก `list` `[ ]` ยังมีกลุ่มข้อมูลอีก 2 แบบที่เจอบ่อยในโค้ดจริง:
+
+```python
+# 1. Tuple ใช้ () — เก็บค่าคงที่ที่ไม่อยากให้ใครแก้
+colors = ("แดง", "เขียว", "น้ำเงิน")
+print(colors[0])  # แดง
+# colors[0] = "ดำ"  <-- Error! แก้ค่าไม่ได้
+
+# 2. Set ใช้ {} — เก็บค่าไม่ซ้ำกัน (ตัดตัวซ้ำให้อัตโนมัติ)
+categories = {"อาหาร", "เดินทาง", "อาหาร", "ช้อปปิ้ง"}
+print(categories)
+# ผลลัพธ์: {'อาหาร', 'เดินทาง', 'ช้อปปิ้ง'}
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>เมื่อไหร่ใช้ <code>tuple</code>?</b><br>
+    เก็บข้อมูลที่ตายตัว ไม่ควรเปลี่ยน เช่น พิกัด <code>(lat, lng)</code>, ชื่อวันในสัปดาห์, ค่าสี RGB
+  </div>
+  <div class="card-blue">
+    <b>เมื่อไหร่ใช้ <code>set</code>?</b><br>
+    อยาก <b>ลบข้อมูลซ้ำ</b> ออกจาก list แบบไวๆ แค่ครอบด้วย <code>set(my_list)</code>!
+  </div>
+  <div class="card-amber text-xs">
+    ⚠️ <code>set</code> ไม่มีลำดับ (อ้างอิงด้วย <code>[0]</code> ไม่ได้) แต่เช็กว่ามีข้อมูลอยู่ไหม (<code>"อาหาร" in categories</code>) ได้เร็วมาก!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 7 · None</span>
+
+# ค่าว่าง `None` ใน Python
+
+`None` แปลว่า **"ยังไม่มีค่า / ว่างเปล่า"** (ไม่ใช่ `0` และไม่ใช่ข้อความว่าง `""`)
+
+```python
+# ตัวอย่างฟังก์ชันค้นหารายการ
+def find_item(records, keyword):
+    for r in records:
+        if keyword in r["title"]:
+            return r
+    return None  # หาไม่เจอ ให้คืนค่า None
+
+result = find_item(records, "กาแฟ")
+
+if result is None:
+    print("ไม่พบรายการที่ค้นหา")
+else:
+    print(f"เจอแล้ว: {result['title']}")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>วิธีเช็กค่า <code>None</code> ที่ถูกต้อง</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li>✅ ใช้ <code>if x is None:</code></li>
+      <li>✅ ใช้ <code>if x is not None:</code></li>
+      <li>⚠️ เลี่ยงการใช้ <code>== None</code></li>
+    </ul>
+  </div>
+  <div class="card-green text-xs">
+    <b>เกร็ดความรู้:</b> ฟังก์ชันที่ไม่ได้เขียน <code>return</code> จะคืนค่า <code>None</code> กลับมาให้อัตโนมัติเสมอ!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 7 · String &amp; List Tricks</span>
+
+# เทคนิคจัดการ `String` &amp; `List` ที่ใช้ทุกวัน
+
+**1. ทำความสะอาดข้อความจาก `input()`**
+
+```python
+raw = "  ค่ากาแฟเย็น  "
+clean = raw.strip()          # ตัดช่องว่างหัว-ท้าย -> "ค่ากาแฟเย็น"
+lower = "YES".lower()        # แปลงเป็นตัวเล็ก -> "yes"
+
+# แยกข้อความด้วยลูกน้ำเป็น list
+tags = "อาหาร,เดินทาง,ที่พัก".split(",")
+# -> ['อาหาร', 'เดินทาง', 'ที่พัก']
+```
+
+**2. ตัดแบ่งข้อมูลด้วย Slicing `[start:stop]`**
+
+```python
+nums = [10, 20, 30, 40, 50]
+print(nums[0:3])   # [10, 20, 30] (3 ตัวแรก)
+print(nums[-2:])   # [40, 50]     (2 ตัวสุดท้าย)
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-blue">
+    <b>ทำไม <code>.strip().lower()</code> ถึงสำคัญมาก?</b><br>
+    เวลาผู้ใช้เผลอพิมพ์ <code>" Q "</code> หรือ <code>"Yes "</code> โปรแกรมจะไม่พลาดเงื่อนไขเพราะช่องว่างหรือตัวพิมพ์ใหญ่!
+  </div>
+  <div class="card">
+    <b>Method ข้อความยอดฮิต</b>
+    <ul class="mt-1 text-xs font-mono space-y-1 text-gray-700">
+      <li><code>.strip()</code> — ตัดเว้นวรรคหัว-ท้าย</li>
+      <li><code>.lower()</code> / <code>.upper()</code> — ตัวเล็ก/ใหญ่</li>
+      <li><code>.replace("เก่า", "ใหม่")</code> — แทนที่คำ</li>
+      <li><code>.split(",")</code> — แยกคำเป็น list</li>
+    </ul>
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 7 · Match / Case</span>
+
+# แยกหลายทางเลือกด้วย `match / case`
+
+ตั้งแต่ Python 3.10+ ใช้ `match / case` แทน `if / elif` ยาวๆ ได้ (เหมาะกับเมนูโปรแกรมมาก!)
+
+```python
+choice = input("เลือกเมนู (1-4): ").strip()
+
+match choice:
+    case "1":
+        print("เพิ่มรายการใหม่")
+    case "2":
+        print("ดูสรุปยอดทั้งหมด")
+    case "3":
+        print("ค้นหารายการ")
+    case "4":
+        print("ออกจากโปรแกรม")
+    case _:
+        print("กรุณาเลือกเลข 1-4 เท่านั้น")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>สังเกต <code>case _:</code> ด้านล่างสุด</b><br>
+    เครื่องหมาย <code>_</code> ทำหน้าที่เหมือน <code>else</code> — คือจับทุกกรณีที่ไม่ตรงกับด้านบนเลย
+  </div>
+  <div class="card-green text-xs">
+    <b>เลือกใช้อะไรดี?</b><br>
+    • เทียบค่าตรงๆ หลายกรณี (เช่น เมนู 1–5) → ใช้ <code>match / case</code> อ่านง่ายมาก<br>
+    • เทียบช่วงตัวเลข (เช่น <code>score >= 80</code>) → ใช้ <code>if / elif / else</code>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 7</span>
+
+# โค้ดด้านล่างนี้จะแสดงผลลัพธ์เป็นตัวเลขกี่ตัว?
+
+```python
+tags = ["อาหาร", "เดินทาง", "อาหาร", "กาแฟ", "เดินทาง"]
+unique_tags = set(tags)
+print(len(unique_tags))
+```
+
+<div class="grid grid-cols-2 gap-2.5 mt-3 text-sm">
+  <div class="card"><b>ก.</b> <code>2</code></div>
+  <div class="card"><b>ข.</b> <code>3</code></div>
+  <div class="card"><b>ค.</b> <code>5</code></div>
+  <div class="card"><b>ง.</b> Error เพราะแปลง list เป็น set ไม่ได้</div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ข (<code>3</code>)!</b> เพราะ <code>set(tags)</code> จะตัดคำที่ซ้ำกันออก เหลือเพียง <code>{'อาหาร', 'เดินทาง', 'กาแฟ'}</code> จำนวน 3 ตัวครับ
+</div>
+
+---
+layout: section
+---
+
+<span class="badge">Part 8</span>
+
+# กันโปรแกรมพัง &amp; โมดูลมาตรฐาน
+
+ดัก Error ด้วย `try / except`, จัดระเบียบโค้ดด้วย `Modules`, ใช้วันที่ `datetime`, `math` และรู้จัก `RegEx`
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 8 · Try / Except</span>
+
+# กันโปรแกรมเด้งปิดด้วย `try / except`
+
+ถ้าผู้ใช้พิมพ์ `"ห้าสิบ"` แทน `50` โปรแกรมปกติจะพังทันที — เราดักไว้ด้วย `try / except` ได้!
+
+```python
+while True:
+    try:
+        amount = float(input("จำนวนเงิน (บาท): "))
+        break  # แปลงเป็นตัวเลขผ่าน -> ออกจากลูป
+    except ValueError:
+        print("❌ กรุณาพิมพ์เป็นตัวเลขเท่านั้นครับ")
+
+print(f"บันทึกยอด {amount:,.2f} บาทสำเร็จ!")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>โครงสร้างการทำงาน</b>
+    <ul class="mt-1 space-y-1 text-gray-700">
+      <li><code>try:</code> — โค้ดที่อาจเกิด Error</li>
+      <li><code>except:</code> — สิ่งที่ให้ทำแทนเมื่อเกิด Error</li>
+      <li><code>finally:</code> — ทำเสมอไม่ว่าจะพังหรือไม่ (ใส่หรือไม่ใส่ก็ได้)</li>
+    </ul>
+  </div>
+  <div class="card-amber text-xs">
+    <b>Error ยอดฮิตที่ควรดัก:</b> <code>ValueError</code> (แปลงตัวเลขไม่ได้), <code>FileNotFoundError</code> (หาไฟล์ไม่เจอ), <code>ZeroDivisionError</code> (หารด้วย 0)
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 8 · Modules</span>
+
+# จัดระเบียบโค้ดด้วย `Modules` (`import`)
+
+โมดูลก็คือไฟล์ `.py` ที่รวมฟังก์ชันไว้ให้เราดึงมาใช้ได้ โดยไม่ต้องเขียนใหม่ทั้งหมด
+
+```python
+# 1. ดึงโมดูลมาตรฐานที่มาพร้อม Python
+import json
+from os import path
+
+# 2. แยกไฟล์โค้ดของตัวเองได้ด้วย!
+# สมมติสร้างไฟล์ชื่อ helper.py ที่มีฟังก์ชัน format_baht()
+import helper
+
+print(helper.format_baht(1500))  # 1,500.00 บาท
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>3 วิธีเขียน <code>import</code> ที่เจอบ่อย</b>
+    <ul class="mt-1 text-xs font-mono space-y-1 text-gray-700">
+      <li><code>import math</code> → เรียก <code>math.sqrt(16)</code></li>
+      <li><code>from math import sqrt</code> → เรียก <code>sqrt(16)</code></li>
+      <li><code>import datetime as dt</code> → ตั้งชื่อย่อให้สั้นลง</li>
+    </ul>
+  </div>
+  <div class="card-blue text-xs">
+    💡 เมื่อโปรเจกต์เริ่มยาวเกิน 100 บรรทัด การแยกไฟล์เป็นโมดูลย่อย (เช่น <code>storage.py</code>, <code>menu.py</code>) จะทำให้ทั้งเราและ AI อ่าน-แก้โค้ดได้ง่ายขึ้นมาก!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 8 · Dates</span>
+
+# จัดการวันที่และเวลาด้วย `datetime`
+
+ใช้ประทับวันที่อัตโนมัติให้รายการรายรับ-รายจ่าย หรือตั้งชื่อไฟล์ตามวันที่ได้ทันที
+
+```python
+from datetime import datetime
+
+# ดึงวัน-เวลาปัจจุบัน
+now = datetime.now()
+
+# จัดรูปแบบเป็นข้อความอ่านง่ายด้วย strftime
+date_str = now.strftime("%Y-%m-%d")
+time_str = now.strftime("%d/%m/%Y %H:%M")
+
+print("วันที่:", date_str)    # เช่น 2026-12-19
+print("เวลา:", time_str)     # เช่น 19/12/2026 09:30
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>รหัสรูปแบบ <code>strftime</code> ที่ใช้บ่อย</b>
+    <div class="grid grid-cols-2 gap-1 font-mono text-xs mt-1.5 text-gray-700">
+      <div><code>%Y</code> ปี 4 หลัก</div>
+      <div><code>%m</code> เดือน (01–12)</div>
+      <div><code>%d</code> วัน (01–31)</div>
+      <div><code>%H</code> ชั่วโมง (00–23)</div>
+      <div><code>%M</code> นาที (00–59)</div>
+      <div><code>%S</code> วินาที (00–59)</div>
+    </div>
+  </div>
+  <div class="card-green text-xs">
+    💡 รูปแบบ <code>YYYY-MM-DD</code> (เช่น <code>2026-12-19</code>) เรียงลำดับจากเก่าไปใหม่ได้ตรงเป๊ะที่สุด!
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge">Part 8 · Math &amp; RegEx</span>
+
+# `math` และ `RegEx (re)` ฉบับใช้จริง
+
+**1. `math` — คำนวณทางคณิตศาสตร์**
+
+```python
+import math
+
+print(math.ceil(4.2))    # ปัดขึ้น -> 5
+print(math.floor(4.9))   # ปัดลง  -> 4
+print(math.sqrt(25))     # รากที่สอง -> 5.0
+```
+
+**2. `re` (RegEx) — ตรวจรูปแบบข้อความ (เช่น เบอร์โทร/อีเมล)**
+
+```python
+import re
+
+phone = "081-234-5678"
+# เช็กรูปแบบเบอร์โทร XXX-XXX-XXXX
+if re.match(r"^\d{3}-\d{3}-\d{4}$", phone):
+    print("✅ รูปแบบเบอร์โทรถูกต้อง")
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-blue">
+    <b>มือใหม่ต้องท่อง RegEx ไหม?</b><br>
+    <b>ไม่ต้องท่องเลยครับ!</b> แค่รู้ว่ามีโมดูล <code>re</code> ไว้ตรวจ/ดึงข้อความตามแพตเทิร์น แล้วสั่งให้ <b>ChatGPT / Gemini / Claude</b> ช่วยเขียนและอธิบาย Pattern ให้เราได้เลย!
+  </div>
+  <div class="prompt-box text-xs">
+    "ช่วยเขียน RegEx ใน Python ด้วยโมดูล <code>re</code> สำหรับเช็กว่าข้อความเป็นอีเมลที่ถูกต้องหรือไม่ พร้อมตัวอย่างทดสอบ 3 เคส"
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 8</span>
+
+# ถ้าอยากกันไม่ให้โปรแกรมพังตอนผู้ใช้พิมพ์ `"abc"` ลงใน `int(input())` ควรใช้โครงสร้างใด?
+
+<div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
+  <div class="card"><b>ก.</b> <code>if / else</code> ครอบบรรทัด <code>int()</code></div>
+  <div class="card"><b>ข.</b> <code>try / except ValueError</code></div>
+  <div class="card"><b>ค.</b> <code>for / in range()</code></div>
+  <div class="card"><b>ง.</b> <code>import math</code></div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ข!</b> เมื่อ <code>int("abc")</code> แปลงไม่ได้ Python จะโยน <code>ValueError</code> การใช้ <code>try / except ValueError</code> จะจับ Error ไว้แล้วแสดงข้อความเตือนแทนที่โปรแกรมจะเด้งปิดครับ
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-blue">Part 9</span>
+
+# โลกของ Library ภายนอก (`PIP` &amp; `VirtualEnv`)
+
+ติดตั้งเครื่องมือสำเร็จรูปจากนักพัฒนาทั่วโลกมาใช้ในโปรเจกต์ของเราอย่างเป็นระเบียบ
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 9 · PIP</span>
+
+# ติดตั้ง Library เพิ่มด้วย `pip`
+
+Python มีคลังแพ็กเกจฟรีนับแสนตัวที่ **PyPI** (`pypi.org`) ติดตั้งผ่าน Terminal ได้ในบรรทัดเดียว:
+
+```bash
+# ติดตั้ง Library สำหรับสร้าง/อ่านไฟล์ Excel
+pip install openpyxl
+
+# ดูรายการแพ็กเกจทั้งหมดที่ติดตั้งไว้
+pip list
+
+# ถอนการติดตั้ง
+pip uninstall openpyxl
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card">
+    <b>Library ยอดฮิตสำหรับต่อยอดงานจริง</b>
+    <ul class="mt-1.5 text-xs space-y-1.5 text-gray-700">
+      <li><code>openpyxl</code> — อ่าน/เขียนไฟล์ Excel (<code>.xlsx</code>)</li>
+      <li><code>requests</code> — ดึงข้อมูลจากเว็บไซต์ / API</li>
+      <li><code>pandas</code> — วิเคราะห์และสรุปตารางข้อมูลขนาดใหญ่</li>
+      <li><code>python-docx</code> — สร้างไฟล์ Word อัตโนมัติ</li>
+    </ul>
+  </div>
+  <div class="card-amber text-xs">
+    💡 <b>Tip:</b> ถ้า AI เขียนโค้ดที่มี <code>import ...</code> แล้วขึ้น <code>ModuleNotFoundError</code> แปลว่าต้อง <code>pip install ชื่อแพ็กเกจ</code> ก่อนครับ
+  </div>
+</div>
+
+---
+layout: two-cols
+---
+
+<span class="badge badge-blue">Part 9 · VirtualEnv</span>
+
+# แยกสภาพแวดล้อมโปรเจกต์ด้วย `venv`
+
+**Virtual Environment** คือการสร้าง "ห้องแยก" สำหรับเก็บแพ็กเกจของแต่ละโปรเจกต์ ไม่ให้เวอร์ชันตีกัน
+
+```bash
+# 1. สร้างห้องแยกชื่อ .venv ในโฟลเดอร์โปรเจกต์
+python -m venv .venv
+
+# 2. เปิดใช้งาน (Windows PowerShell)
+.venv\Scripts\Activate.ps1
+
+# 2. เปิดใช้งาน (macOS / Linux)
+source .venv/bin/activate
+
+# 3. บันทึกรายชื่อแพ็กเกจไว้ให้คนอื่นลงตามได้
+pip freeze > requirements.txt
+```
+
+::right::
+
+<div class="pl-6 mt-10 space-y-3 text-sm">
+  <div class="card-green">
+    <b>เช็กยังไงว่าเข้า <code>.venv</code> แล้ว?</b><br>
+    ด้านหน้าบรรทัดใน Terminal จะมีคำว่า <code>(.venv)</code> โผล่ขึ้นมาครับ
+  </div>
+  <div class="card">
+    <b>เอาไฟล์ <code>requirements.txt</code> ไปทำอะไร?</b><br>
+    เวลาย้ายเครื่องหรือส่งโปรเจกต์ให้เพื่อน แค่รันคำสั่งเดียว:<br>
+    <code class="text-xs">pip install -r requirements.txt</code>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<span class="badge badge-amber">Quiz ท้ายบทที่ 9</span>
+
+# ถ้า AI เขียนโค้ดที่มีบรรทัด `import openpyxl` แล้วรันเจอ `ModuleNotFoundError: No module named 'openpyxl'` ต้องแก้ยังไง?
+
+<div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
+  <div class="card"><b>ก.</b> ลบบรรทัด <code>import openpyxl</code> ทิ้ง</div>
+  <div class="card"><b>ข.</b> รันคำสั่ง <code>pip install openpyxl</code> ใน Terminal</div>
+  <div class="card"><b>ค.</b> รีสตาร์ตเครื่องคอมพิวเตอร์แล้วรันใหม่</div>
+  <div class="card"><b>ง.</b> เปลี่ยนชื่อไฟล์เป็น <code>openpyxl.py</code></div>
+</div>
+
+<div v-click class="quiz-answer">
+  <b>เฉลย: ข้อ ข!</b> <code>ModuleNotFoundError</code> แปลว่ายังไม่ได้ติดตั้ง Library ภายนอกตัวนั้นลงในเครื่อง/venv แค่รัน <code>pip install openpyxl</code> ก็ใช้งานได้ทันทีครับ
+</div>
+
+---
+layout: section
+---
+
+<span class="badge badge-green">Part 10</span>
+
+# Mini-Project v2: อัปเกรดให้พร้อมใช้จริง!
+
+รวมพลังความรู้รอบที่ 2 (`try/except`, `datetime`, `set`, `pip`) + AI อัปเกรด `expense_tracker.py`
+
+---
+layout: default
+---
+
+<span class="badge badge-green">Part 10 · Workshop รอบที่ 2</span>
+
+# โจทย์ลงมือทำ: อัปเกรด `expense_tracker.py` → เวอร์ชัน 2
+
+เปิดโปรเจกต์เดิมจากรอบที่ 1 แล้วใช้ความรู้รอบที่ 2 + **ChatGPT / Gemini / Claude** อัปเกรดให้ครบทั้ง 4 จุด:
+
+<div class="grid grid-cols-2 gap-3 mt-3">
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">1. กันโปรแกรมพังด้วย <code>try / except</code></div>
+    <p class="text-xs text-gray-600">ถ้าผู้ใช้พิมพ์จำนวนเงินผิดเป็นตัวอักษร ให้แจ้งเตือนแล้วถามใหม่แทนที่จะเด้งปิด</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">2. ลงวันที่อัตโนมัติด้วย <code>datetime</code></div>
+    <p class="text-xs text-gray-600">บันทึกรูปแบบ <code>YYYY-MM-DD</code> กำกับทุกรายการและแสดงในหน้าสรุปยอด</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-blue-700 mb-1">3. เพิ่มหมวดหมู่ &amp; สรุปด้วย <code>set</code></div>
+    <p class="text-xs text-gray-600">ดึงหมวดหมู่ที่ไม่ซ้ำกันด้วย <code>set</code> แล้วสรุปยอดรวมแยกตามแต่ละหมวด</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">4. Export เป็นไฟล์ Excel (<code>.xlsx</code>)</div>
+    <p class="text-xs text-gray-700">สร้าง <code>.venv</code> → <code>pip install openpyxl</code> แล้วให้ AI ช่วยเพิ่มเมนูส่งออกเป็นไฟล์ Excel!</p>
+  </div>
+</div>
+
+<div class="prompt-box mt-3 text-xs">
+  <b>ตัวอย่าง Prompt:</b> "นี่คือโค้ด <code>expense_tracker.py</code> ของฉัน [วางโค้ด] ช่วยอัปเกรดให้: 1) ดัก <code>ValueError</code> ด้วย <code>try/except</code> 2) บันทึกวันที่อัตโนมัติด้วย <code>datetime</code> 3) เพิ่มเมนู Export เป็น <code>expenses.xlsx</code> ด้วย <code>openpyxl</code> ขอโค้ดอ่านง่ายพร้อมคอมเมนต์ภาษาไทย"
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-green">Wrap Up · จบครบทั้ง 2 รอบ</span>
+
+# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI แล้ว 🎉
+
+<div class="grid grid-cols-3 gap-4 mt-5 text-left">
+  <div class="card">
+    <div class="font-bold text-blue-600 mb-1">รอบที่ 1 (พื้นฐานแกนหลัก)</div>
+    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และการใช้ AI ช่วยเขียน-แก้โค้ด</p>
+  </div>
+  <div class="card">
+    <div class="font-bold text-purple-600 mb-1">รอบที่ 2 (ระดับใช้งานจริง)</div>
+    <p class="text-xs text-gray-600">Tuples/Sets/None, String Slicing, match/case, Try/Except, Modules, Dates, RegEx, PIP &amp; venv</p>
+  </div>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">ก้าวต่อไปที่แนะนำ</div>
+    <p class="text-xs text-gray-700">ลองทำ <b>Post-test (ชุดเดียวกับ Pre-test)</b> เพื่อดูคะแนนที่เพิ่มขึ้น แล้วเริ่มนำ Python + AI ไปทุ่นแรงในงานจริง!</p>
+  </div>
+</div>
+
+<div class="mt-6 text-sm text-gray-500">
+  ขอบคุณทุกคนที่ตั้งใจเรียนตลอดทั้ง 2 รอบครับ · มีคำถามเพิ่มเติมถามได้เลย!
 </div>
