@@ -840,6 +840,20 @@ for num in range(1, 7):
 </div>
 
 ---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">☕ พักเบรก · รอบที่ 1</span>
+
+# พักเบรก 15 นาที
+
+<div class="card max-w-lg mx-auto mt-5 text-sm text-gray-700">
+  พักสายตา ยืดเส้นยืดสาย หรือถามคำถามช่วงครึ่งแรก (Part 1–3) ได้เลยครับ<br>
+  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 4–6 (List, Dict, JSON, AI &amp; Mini-Project)</b>
+</div>
+
+---
 layout: section
 ---
 
@@ -1489,7 +1503,7 @@ layout: section
 
 <span class="badge badge-purple">รอบที่ 2 · วันต่อไป (3 ชั่วโมง)</span>
 
-# Python ระดับใช้งานจริง &amp; ต่อยอดด้วย AI
+# Python ระดับใช้งานจริง & ต่อยอดด้วย AI
 
 เติมหัวข้อสำคัญที่คนเขียน Python ต้องรู้ เพื่อสร้างโปรแกรมที่เสถียรและใช้งานได้จริงในงานประจำวัน
 
@@ -1526,7 +1540,7 @@ layout: section
 
 <span class="badge">Part 7</span>
 
-# ข้อมูล &amp; เงื่อนไขเพิ่มเติมที่ต้องรู้
+# ข้อมูล & เงื่อนไขเพิ่มเติมที่ต้องรู้
 
 รู้จัก `Tuples`, `Sets`, `None`, เทคนิคจัดการข้อความ/ลิสต์ และ `match / case`
 
@@ -1616,7 +1630,7 @@ layout: two-cols
 
 <span class="badge">Part 7 · String &amp; List Tricks</span>
 
-# เทคนิคจัดการ `String` &amp; `List` ที่ใช้ทุกวัน
+# เทคนิคจัดการ `String` & `List` ที่ใช้ทุกวัน
 
 **1. ทำความสะอาดข้อความจาก `input()`**
 
@@ -1727,7 +1741,7 @@ layout: section
 
 <span class="badge">Part 8</span>
 
-# กันโปรแกรมพัง &amp; โมดูลมาตรฐาน
+# กันโปรแกรมพัง & โมดูลมาตรฐาน
 
 ดัก Error ด้วย `try / except`, จัดระเบียบโค้ดด้วย `Modules`, ใช้วันที่ `datetime`, `math` และรู้จัก `RegEx`
 
@@ -1910,12 +1924,26 @@ layout: default
 </div>
 
 ---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">☕ พักเบรก · รอบที่ 2</span>
+
+# พักเบรก 15 นาที
+
+<div class="card max-w-lg mx-auto mt-5 text-sm text-gray-700">
+  พักสายตาหรือทบทวน <code>try / except</code> และ <code>datetime</code> กันก่อนนะครับ<br>
+  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 9–10 (PIP, VirtualEnv &amp; Mini-Project v2)</b>
+</div>
+
+---
 layout: section
 ---
 
 <span class="badge badge-blue">Part 9</span>
 
-# โลกของ Library ภายนอก (`PIP` &amp; `VirtualEnv`)
+# โลกของ Library ภายนอก (`PIP` & `VirtualEnv`)
 
 ติดตั้งเครื่องมือสำเร็จรูปจากนักพัฒนาทั่วโลกมาใช้ในโปรเจกต์ของเราอย่างเป็นระเบียบ
 
@@ -2111,7 +2139,7 @@ layout: section
 
 <span class="badge badge-purple">รอบที่ 3 · วันต่อไป (3 ชั่วโมง)</span>
 
-# Python Classes &amp; OOP
+# Python Classes & OOP
 
 ออกแบบโค้ดเชิงวัตถุ (Object-Oriented Programming) ให้เป็นระเบียบ ขยายต่อได้ง่าย และอ่านโค้ดระดับโปรออก
 
@@ -2144,7 +2172,7 @@ layout: section
 
 <span class="badge">Part 11</span>
 
-# พื้นฐาน OOP &amp; การสร้าง Class
+# พื้นฐาน OOP & การสร้าง Class
 
 เปลี่ยนจาก `dict` กระจัดกระจาย มาสร้าง "พิมพ์เขียว" ที่รวมทั้งข้อมูลและพฤติกรรมไว้ด้วยกัน
 
@@ -2446,6 +2474,20 @@ layout: default
 </div>
 
 ---
+layout: center
+class: text-center
+---
+
+<span class="badge badge-amber">☕ พักเบรก · รอบที่ 3</span>
+
+# พักเบรก 15 นาที
+
+<div class="card max-w-lg mx-auto mt-5 text-sm text-gray-700">
+  พักสมองจาก Class, <code>__init__</code>, <code>self</code> และ Magic Methods กันสักครู่ครับ<br>
+  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 12–13 (เสาหลัก OOP &amp; Refactor เป็น OOP ด้วย AI)</b>
+</div>
+
+---
 layout: section
 ---
 
@@ -2692,7 +2734,7 @@ class: text-center
 
 <span class="badge badge-green">Wrap Up · รอบที่ 3</span>
 
-# ยินดีด้วย! จบรอบที่ 3 (Python Classes &amp; OOP) แล้ว 🎉
+# ยินดีด้วย! จบรอบที่ 3 (Python Classes & OOP) แล้ว 🎉
 
 <div class="grid grid-cols-3 gap-3.5 mt-5 text-left">
   <div class="card">
