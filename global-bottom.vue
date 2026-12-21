@@ -24,7 +24,8 @@
 .slide-corner-logo {
   width: 1.35rem;
   height: 1.35rem;
-  object-fit: contain;
+  border-radius: 5px;
+  object-fit: cover;
 }
 
 .slide-corner-text {

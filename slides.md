@@ -15,7 +15,7 @@ layout: intro
 ---
 
 <div class="flex items-center gap-3 mb-5">
-  <img src="/logo.png" alt="IT-Technocom Logo" class="w-12 h-12 object-contain" />
+  <img src="/logo.png" alt="IT-Technocom Logo" class="w-11 h-11 rounded-xl shadow-sm object-cover" />
   <span class="text-xl font-bold tracking-tight text-gray-800">IT-Technocom</span>
 </div>
 
