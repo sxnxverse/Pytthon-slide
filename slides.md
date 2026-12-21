@@ -14,7 +14,10 @@ fonts:
 layout: intro
 ---
 
-<img src="/logo.png" alt="Logo" class="w-16 h-16 rounded-2xl shadow-md mb-5 object-cover" />
+<div class="flex items-center gap-3 mb-5">
+  <img src="/logo.png" alt="IT-Technocom Logo" class="w-12 h-12 object-contain" />
+  <span class="text-xl font-bold tracking-tight text-gray-800">IT-Technocom</span>
+</div>
 
 # Python Basic to AI
 
