@@ -1,6 +1,7 @@
 ---
 theme: apple-basic
 title: Python Basic to AI
+favicon: /logo.png
 info: |
   เวิร์กชอปสอนเขียนโปรแกรม Python พื้นฐานสำหรับมือใหม่
   ไปจนถึงการใช้ Official LLM (ChatGPT, Gemini, Claude) ช่วยเขียนและต่อยอดโค้ด
@@ -12,6 +13,8 @@ fonts:
   mono: JetBrains Mono
 layout: intro
 ---
+
+<img src="/logo.png" alt="Logo" class="w-16 h-16 rounded-2xl shadow-md mb-5 object-cover" />
 
 # Python Basic to AI
 
