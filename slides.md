@@ -25,7 +25,6 @@ layout: intro
 
 <div class="pt-8 text-sm text-gray-500">
   เวิร์กชอป 4 รอบ · ตั้งแต่พื้นฐาน Python จนถึง OOP, File Handling &amp; AI<br>
-  ผู้สอน: [ระบุชื่อผู้สอน] · วันที่: [ระบุวันที่]
 </div>
 
 ---
