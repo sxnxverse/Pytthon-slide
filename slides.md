@@ -1,10 +1,10 @@
 ---
 theme: apple-basic
-title: Python Basic to AI
+title: Python Programming
 favicon: /logo.png
 info: |
-  เวิร์กชอปสอนเขียนโปรแกรม Python พื้นฐานสำหรับมือใหม่
-  ไปจนถึงการใช้ Official LLM (ChatGPT, Gemini, Claude) ช่วยเขียนและต่อยอดโค้ด
+  เวิร์กชอปสอนเขียนโปรแกรม Python ตั้งแต่พื้นฐานสำหรับมือใหม่
+  ฝึกเขียนโค้ดด้วยมือจริงจนถึงระดับใช้งานจริง, OOP และ File Handling
 colorSchema: light
 transition: slide-left
 mdc: true
@@ -19,12 +19,12 @@ layout: intro
   <span class="text-xl font-bold tracking-tight text-gray-800">IT-Technocom</span>
 </div>
 
-# Python Basic to AI
+# Python Programming
 
-จากไม่เคยเขียนโค้ดเลย สู่การเขียน Python และใช้ AI ช่วยสร้างโปรแกรมจริง
+จากไม่เคยเขียนโค้ดเลย สู่การเขียน Python ด้วยมือและสร้างโปรแกรมใช้งานจริง
 
 <div class="pt-8 text-sm text-gray-500">
-  เวิร์กชอป 4 รอบ · ตั้งแต่พื้นฐาน Python จนถึง OOP, File Handling &amp; AI<br>
+  เวิร์กชอป 4 รอบ · ตั้งแต่พื้นฐาน Python จนถึง OOP และ File Handling<br>
 </div>
 
 ---
@@ -37,209 +37,29 @@ layout: default
 
 <div class="grid grid-cols-2 gap-3 mt-3">
   <div class="card">
-    <div class="font-bold text-blue-600">Part 1 · เตรียมเครื่อง (25 นาที)</div>
+    <div class="font-bold text-blue-600">Part 1 · เตรียมเครื่อง (30 นาที)</div>
     <div class="text-sm text-gray-600 mt-1">ทำไมต้อง Python, ติดตั้ง Python + VS Code, รันไฟล์ <code>.py</code> แรกใน Terminal</div>
   </div>
   <div class="card">
-    <div class="font-bold text-blue-600">Part 2 · ตัวแปรและข้อมูล (30 นาที)</div>
+    <div class="font-bold text-blue-600">Part 2 · ตัวแปรและข้อมูล (35 นาที)</div>
     <div class="text-sm text-gray-600 mt-1"><code>print</code>, <code>input</code>, ตัวแปร, ชนิดข้อมูล, <code>f-string</code> + Quiz</div>
   </div>
   <div class="card">
-    <div class="font-bold text-blue-600">Part 3 · ตัดสินใจและทำซ้ำ (30 นาที)</div>
+    <div class="font-bold text-blue-600">Part 3 · ตัดสินใจและทำซ้ำ (35 นาที)</div>
     <div class="text-sm text-gray-600 mt-1">เงื่อนไข <code>if / elif / else</code> และลูป <code>for / while</code> + Quiz</div>
   </div>
   <div class="card">
-    <div class="font-bold text-blue-600">Part 4 · ข้อมูล ฟังก์ชัน และไฟล์ (35 นาที)</div>
+    <div class="font-bold text-blue-600">Part 4 · ข้อมูล ฟังก์ชัน และไฟล์ (40 นาที)</div>
     <div class="text-sm text-gray-600 mt-1"><code>list</code>, <code>dict</code>, <code>def</code> และการเซฟไฟล์ <code>json</code> + Quiz</div>
   </div>
-  <div class="card-blue">
-    <div class="font-bold text-blue-700">Part 5 · ใช้ AI ช่วยเขียนโค้ด (25 นาที)</div>
-    <div class="text-sm text-gray-700 mt-1">ใช้ ChatGPT / Gemini / Claude เขียน อธิบาย และแก้บั๊กอย่างมืออาชีพ + Quiz</div>
-  </div>
-  <div class="card-green">
-    <div class="font-bold text-green-700">Part 6 · Mini-Project v1 (35 นาที)</div>
-    <div class="text-sm text-gray-700 mt-1">สร้างโปรแกรมบันทึกรายรับ-รายจ่าย แล้วใช้ AI ช่วยต่อยอดฟีเจอร์จริง</div>
+  <div class="card-green col-span-2">
+    <div class="font-bold text-green-700">Part 5 · Mini-Project v1 (40 นาที)</div>
+    <div class="text-sm text-gray-700 mt-1">ลงมือเขียนโปรแกรมบันทึกรายรับ-รายจ่าย (<code>expense_tracker.py</code>) และต่อยอดฟีเจอร์ด้วยตัวเอง</div>
   </div>
 </div>
 
 <div class="card-amber mt-3 text-xs text-center">
   📌 <b>จบรอบที่ 1 จะมีหน้าคั่นชัดเจน</b> · เลื่อนต่อหน้าถัดไปสำหรับเนื้อหา <b>รอบที่ 2 (วันต่อไป · 3 ชม.)</b>
-</div>
-
----
-layout: section
----
-
-<span class="badge badge-amber">Pre-test · 5 นาที</span>
-
-# แบบทดสอบก่อนเรียน (10 ข้อ)
-
-ไม่ต้องกังวลถ้ายังทำไม่ได้นะครับ ตอบตามความเข้าใจตอนนี้ได้เลย เพื่อใช้วัดความก้าวหน้าหลังจบคอร์ส!
-
----
-layout: default
----
-
-<span class="badge badge-amber">Pre-test · ข้อ 1 – 2</span>
-
-# เช็กพื้นฐานก่อนเริ่มเรียน (1/5)
-
-<div class="grid grid-cols-2 gap-5 mt-5">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 1. ไฟล์โค้ดภาษา Python ใช้นามสกุลไฟล์อะไร?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> <code>.pt</code></li>
-      <li><b>ข.</b> <code>.py</code></li>
-      <li><b>ค.</b> <code>.python</code></li>
-      <li><b>ง.</b> <code>.txt</code></li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 2. หากต้องการแสดงคำว่า <code>สวัสดี</code> ออกทางหน้าจอ ต้องใช้คำสั่งใด?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> <code>show("สวัสดี")</code></li>
-      <li><b>ข.</b> <code>echo("สวัสดี")</code></li>
-      <li><b>ค.</b> <code>print("สวัสดี")</code></li>
-      <li><b>ง.</b> <code>input("สวัสดี")</code></li>
-    </ul>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-amber">Pre-test · ข้อ 3 – 4</span>
-
-# เช็กพื้นฐานก่อนเริ่มเรียน (2/5)
-
-<div class="grid grid-cols-2 gap-5 mt-5">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 3. ในภาษา Python เครื่องหมายใดใช้เขียน "คอมเมนต์" ที่โปรแกรมจะไม่รัน?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> <code>#</code></li>
-      <li><b>ข.</b> <code>//</code></li>
-      <li><b>ค.</b> <code>@</code></li>
-      <li><b>ง.</b> <code>$</code></li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 4. ข้อมูล <code>"100"</code> (มีเครื่องหมายคำพูดครอบ) เป็นข้อมูลชนิดใด?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> จำนวนเต็ม (<code>int</code>)</li>
-      <li><b>ข.</b> ทศนิยม (<code>float</code>)</li>
-      <li><b>ค.</b> ข้อความ (<code>str</code>)</li>
-      <li><b>ง.</b> ค่าความจริง (<code>bool</code>)</li>
-    </ul>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-amber">Pre-test · ข้อ 5 – 6</span>
-
-# เช็กพื้นฐานก่อนเริ่มเรียน (3/5)
-
-<div class="grid grid-cols-2 gap-5 mt-4">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-2">ข้อ 5. โค้ดนี้จะแสดงผลลัพธ์อะไร?</div>
-
-```python
-price = 50
-qty = 3
-print(price * qty)
-```
-
-    <div class="grid grid-cols-2 gap-2 text-sm text-gray-700 mt-3">
-      <div><b>ก.</b> <code>503</code></div>
-      <div><b>ข.</b> <code>53</code></div>
-      <div><b>ค.</b> <code>150</code></div>
-      <div><b>ง.</b> <code>price * qty</code></div>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-2">ข้อ 6. โค้ดนี้จะแสดงคำว่าอะไร?</div>
-
-```python
-score = 70
-if score >= 50:
-    print("ผ่าน")
-else:
-    print("ไม่ผ่าน")
-```
-
-    <div class="grid grid-cols-2 gap-2 text-sm text-gray-700 mt-2">
-      <div><b>ก.</b> <code>ผ่าน</code></div>
-      <div><b>ข.</b> <code>ไม่ผ่าน</code></div>
-      <div><b>ค.</b> <code>70</code></div>
-      <div><b>ง.</b> ไม่แสดงอะไรเลย</div>
-    </div>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-amber">Pre-test · ข้อ 7 – 8</span>
-
-# เช็กพื้นฐานก่อนเริ่มเรียน (4/5)
-
-<div class="grid grid-cols-2 gap-5 mt-5">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 7. หากต้องการให้โปรแกรมทำคำสั่งเดิมซ้ำๆ หลายรอบ ควรใช้คำสั่งกลุ่มใด?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> <code>if</code> / <code>else</code></li>
-      <li><b>ข.</b> <code>print</code> / <code>input</code></li>
-      <li><b>ค.</b> <code>for</code> / <code>while</code></li>
-      <li><b>ง.</b> <code>int</code> / <code>str</code></li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-3">ข้อ 8. กำหนด <code>menus = ["กะเพรา", "ข้าวผัด", "ก๋วยเตี๋ยว"]</code> คำสั่ง <code>print(menus[0])</code> ได้อะไร?</div>
-    <ul class="space-y-2 text-sm text-gray-700">
-      <li><b>ก.</b> <code>กะเพรา</code></li>
-      <li><b>ข.</b> <code>ข้าวผัด</code></li>
-      <li><b>ค.</b> <code>ก๋วยเตี๋ยว</code></li>
-      <li><b>ง.</b> Error เพราะไม่มีตำแหน่งที่ 0</li>
-    </ul>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-amber">Pre-test · ข้อ 9 – 10</span>
-
-# เช็กพื้นฐานก่อนเริ่มเรียน (5/5)
-
-<div class="grid grid-cols-2 gap-5 mt-4">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-2">ข้อ 9. เมื่อรันโค้ดแล้วเจอ Error วิธีถาม AI ที่ได้ผลดีที่สุดคือข้อใด?</div>
-    <ul class="space-y-1.5 text-xs text-gray-700 leading-relaxed">
-      <li><b>ก.</b> พิมพ์แค่ว่า "โค้ดพัง ช่วยแก้หน่อย"</li>
-      <li><b>ข.</b> สั่งให้ลบแล้วเขียนใหม่ทั้งหมดโดยไม่ส่งโค้ดเดิม</li>
-      <li><b>ค.</b> ส่งทั้งโค้ด + ข้อความ Error ทั้งหมด + บอกเป้าหมายที่ต้องการ</li>
-      <li><b>ง.</b> ส่งเฉพาะบรรทัดแรกของโค้ดโดยไม่ต้องส่ง Error</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-2">ข้อ 10. ข้อใด <u>ไม่ควร</u> ทำเมื่อใช้ AI ช่วยเขียนโค้ด?</div>
-    <ul class="space-y-1.5 text-xs text-gray-700 leading-relaxed">
-      <li><b>ก.</b> ขอให้ AI ช่วยอธิบายโค้ดทีละบรรทัด</li>
-      <li><b>ข.</b> ลองรันและตรวจสอบโค้ดที่ AI เขียนให้ก่อนใช้งาน</li>
-      <li><b>ค.</b> นำรหัสผ่านหรือข้อมูลลับของลูกค้าไปวางในแชต AI</li>
-      <li><b>ง.</b> บอก AI ว่าเราเป็นมือใหม่ ขอโค้ดที่อ่านง่าย</li>
-    </ul>
-  </div>
 </div>
 
 ---
@@ -258,24 +78,24 @@ layout: default
 
 <span class="badge">Part 1 · Why Python?</span>
 
-# ทำไมต้องเรียน Python ในยุคที่มี AI?
+# ทำไมต้องเรียนเขียนโปรแกรมด้วย Python?
 
 <div class="grid grid-cols-2 gap-5 mt-5">
   <div class="card">
     <h3 class="text-lg mb-2">1. อ่านง่ายใกล้เคียงภาษาอังกฤษ</h3>
-    <p class="text-sm text-gray-600">ไม่ต้องจำสัญลักษณ์ซับซ้อน มือใหม่ทำความเข้าใจโครงสร้างได้เร็วที่สุดในบรรดาภาษาโปรแกรม</p>
+    <p class="text-sm text-gray-600">ไม่ต้องจำสัญลักษณ์ซับซ้อน มือใหม่ทำความเข้าใจโครงสร้างและฝึกเขียนเองได้เร็วที่สุดในบรรดาภาษาโปรแกรม</p>
   </div>
   <div class="card">
     <h3 class="text-lg mb-2">2. ทำได้แทบทุกอย่าง</h3>
-    <p class="text-sm text-gray-600">งานออฟฟิศอัตโนมัติ, จัดการไฟล์ Excel/CSV, เว็บไซต์, วิเคราะห์ข้อมูล ไปจนถึงงาน AI</p>
+    <p class="text-sm text-gray-600">งานออฟฟิศอัตโนมัติ, จัดการไฟล์ Excel/CSV, เว็บไซต์, วิเคราะห์ข้อมูล ไปจนถึงโปรแกรมใช้งานทั่วไป</p>
   </div>
   <div class="card-blue">
-    <h3 class="text-lg mb-2">3. AI เขียน Python เก่งมาก</h3>
-    <p class="text-sm text-gray-700">ChatGPT, Gemini และ Claude ถูกเทรนด้วยโค้ด Python มหาศาล จึงให้คำตอบที่แม่นยำ</p>
+    <h3 class="text-lg mb-2">3. คลังเครื่องมือ (Library) มหาศาล</h3>
+    <p class="text-sm text-gray-700">มีโมดูลมาตรฐานและแพ็กเกจฟรีจากนักพัฒนาทั่วโลก ช่วยลดเวลาเขียนโค้ดซ้ำซ้อนได้เยอะมาก</p>
   </div>
   <div class="card-green">
-    <h3 class="text-lg mb-2">4. อ่านโค้ดเป็น = คุม AI ได้</h3>
-    <p class="text-sm text-gray-700">เราไม่จำเป็นต้องจำทุกคำสั่ง แต่ต้อง <b>อ่านเข้าใจ สั่งงานเป็น และตรวจสอบได้</b> เมื่อ AI เขียนให้</p>
+    <h3 class="text-lg mb-2">4. ฝึกคิดอย่างเป็นระบบ (Logical Thinking)</h3>
+    <p class="text-sm text-gray-700">การลงมือเขียนโค้ดเองทีละบรรทัด ช่วยให้เข้าใจการทำงานจริง แก้บั๊กเป็น และต่อยอดได้ทุกภาษาในอนาคต</p>
   </div>
 </div>
 
@@ -855,7 +675,7 @@ class: text-center
 
 <div class="card max-w-lg mx-auto mt-5 text-sm text-gray-700">
   พักสายตา ยืดเส้นยืดสาย หรือถามคำถามช่วงครึ่งแรก (Part 1–3) ได้เลยครับ<br>
-  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 4–6 (List, Dict, JSON, AI &amp; Mini-Project)</b>
+  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 4–5 (List, Dict, JSON &amp; Mini-Project)</b>
 </div>
 
 ---
@@ -1014,7 +834,7 @@ print(f"สินค้า 2 เหลือ {p2:.2f} บาท")
     </ul>
   </div>
   <div class="card-green text-xs">
-    เวลาสั่ง AI ช่วยเขียนโปรแกรม การแบ่งงานเป็นฟังก์ชันย่อยๆ จะทำให้แก้โค้ดได้ง่ายขึ้นมาก!
+    การแบ่งงานเป็นฟังก์ชันย่อยๆ จะทำให้โค้ดอ่านง่าย ดูแลรักษาสะดวก และแก้ไขเฉพาะจุดได้ง่ายขึ้นมาก!
   </div>
 </div>
 
@@ -1120,181 +940,17 @@ print(f"ตอนนี้มีทั้งหมด {___(records)} ราย�
 layout: section
 ---
 
-<span class="badge badge-purple">Part 5</span>
-
-# ใช้ AI (Official LLM) ช่วยเขียนโค้ด Python
-
-เปลี่ยน ChatGPT, Gemini หรือ Claude ให้กลายเป็นรุ่นพี่ Pair Programmer ส่วนตัว (ไม่ต้องใช้ API)
-
----
-layout: default
----
-
-<span class="badge badge-purple">Part 5 · Mindset</span>
-
-# AI คือ "รุ่นพี่ช่วยเขียนโค้ด" ไม่ใช่เครื่องปั๊มโค้ด
-
-เราสามารถเปิดหน้าเว็บ/แอป Official ของ **ChatGPT**, **Gemini** หรือ **Claude** มาช่วยได้ 3 บทบาทหลัก:
-
-<div class="grid grid-cols-3 gap-4 mt-5">
-  <div class="card-blue">
-    <div class="text-2xl mb-2">✍️</div>
-    <div class="font-bold mb-1">1. ช่วยร่าง & ต่อยอดโค้ด</div>
-    <p class="text-sm text-gray-700">บอกความต้องการเป็นภาษาไทย ให้ AI ช่วยเขียนฟังก์ชันใหม่หรือปรับปรุงโค้ดเดิมของเรา</p>
-  </div>
-  <div class="card-green">
-    <div class="text-2xl mb-2">🔍</div>
-    <div class="font-bold mb-1">2. ช่วยอธิบายทีละบรรทัด</div>
-    <p class="text-sm text-gray-700">เจอโค้ดที่งงก็แปะถามได้เลย สั่งให้อธิบายแบบมือใหม่เข้าใจง่าย พร้อมยกตัวอย่าง</p>
-  </div>
-  <div class="card-amber">
-    <div class="text-2xl mb-2">🛠️</div>
-    <div class="font-bold mb-1">3. ช่วยหาบั๊ก (Debug)</div>
-    <p class="text-sm text-gray-700">โปรแกรมพัง Error แดงเถือก? ก๊อปโค้ด + ข้อความ Error ไปให้ AI ช่วยวิเคราะห์และชี้จุดแก้</p>
-  </div>
-</div>
-
-<div class="card mt-5 text-sm text-center">
-  <b>หัวใจสำคัญ:</b> เพราะเราเรียนพื้นฐาน Python Part 1–4 มาแล้ว วันนี้เราจึง <b>อ่านโค้ดที่ AI ให้รู้เรื่อง และคุมมันได้!</b>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-purple">Part 5 · Prompting Formula</span>
-
-# สูตรเขียน Prompt ให้ได้โค้ด Python ที่รันผ่านจริง
-
-ใช้สูตร **4 องค์ประกอบ**: `บริบท (Context)` + `เป้าหมาย (Goal)` + `ข้อจำกัด (Constraints)` + `รูปแบบคำตอบ`
-
-<div class="grid grid-cols-2 gap-4 mt-4">
-  <div class="card-red">
-    <div class="font-bold text-red-700 mb-2">❌ Prompt ที่คลุมเครือ</div>
-    <div class="bg-white p-3 rounded border border-red-200 text-sm italic">
-      "เขียนโปรแกรมรายรับรายจ่ายด้วย Python ให้หน่อย"
-    </div>
-    <ul class="text-xs text-red-800 mt-3 space-y-1">
-      <li>• AI อาจใช้ Library ซับซ้อนที่เรายังไม่ได้ติดตั้ง</li>
-      <li>• โค้ดอาจยาวและยากเกินระดับมือใหม่</li>
-      <li>• ไม่รู้ว่าจะเซฟข้อมูลยังไง หรือรันแบบไหน</li>
-    </ul>
-  </div>
-
-  <div class="card-green">
-    <div class="font-bold text-green-700 mb-2">✅ Prompt ที่ดีและชัดเจน</div>
-    <div class="bg-white p-3 rounded border border-green-200 text-xs leading-relaxed">
-      "ฉันเป็นมือใหม่ Python ใช้ VS Code บน Windows อยากสร้างโปรแกรมรายรับ-รายจ่ายบน Terminal ขอใช้แค่ Python มาตรฐาน (ไม่ต้องลง library เพิ่ม) เก็บข้อมูลลงไฟล์ JSON แบ่งเป็นฟังก์ชันอ่านง่าย และใส่คอมเมนต์ภาษาไทยทุกส่วน"
-    </div>
-    <ul class="text-xs text-green-800 mt-2 space-y-1">
-      <li>• ได้โค้ดที่รันผ่านทันที ไม่มี Error จาก Library</li>
-      <li>• อ่านเข้าใจง่าย แก้ไขต่อได้เอง</li>
-    </ul>
-  </div>
-</div>
-
----
-layout: two-cols
----
-
-<span class="badge badge-purple">Part 5 · Explain & Debug</span>
-
-# เทคนิคให้ AI อธิบายโค้ด & แก้บั๊ก
-
-**1. เมื่ออยากเข้าใจโค้ดที่ AI เขียนให้:**
-
-<div class="prompt-box mt-2">
-  "ช่วยอธิบายโค้ดนี้ทีละบรรทัดแบบเข้าใจง่ายสำหรับมือใหม่หน่อย ว่าแต่ละบรรทัดทำหน้าที่อะไร:<br>
-  [วางโค้ดตรงนี้]"
-</div>
-
-**2. เมื่อรันแล้วเจอ Error ใน Terminal:**
-
-<div class="prompt-box mt-2">
-  "ฉันรันโค้ด Python นี้แล้วเจอ Error ด้านล่าง ช่วยบอกหน่อยว่าเกิดจากอะไร และต้องแก้ตรงบรรทัดไหนบ้าง:<br>
-  โค้ด: [วางโค้ด]<br>
-  Error: [ก๊อปข้อความ Error จาก Terminal มาวางทั้งหมด]"
-</div>
-
-::right::
-
-<div class="pl-6 mt-12">
-  <div class="card">
-    <div class="font-bold text-sm mb-2">ตัวอย่าง Error ที่ควรก๊อปไปให้ AI</div>
-    <pre class="bg-gray-900 text-red-400 p-3 rounded-lg text-xs font-mono leading-relaxed">Traceback (most recent call last):
-  File "app.py", line 12, in &lt;module&gt;
-    total = price + 50
-TypeError: can only concatenate str
-(not "int") to str</pre>
-    <p class="text-xs text-gray-600 mt-2">
-      💡 <b>ทริค:</b> ก๊อปมาทั้งก้อนตั้งแต่ <code>Traceback</code> จนถึงบรรทัดสุดท้าย AI จะชี้เลขบรรทัดที่ผิดได้แม่นเป๊ะ!
-    </p>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-purple">Part 5 · Safety Rules</span>
-
-# กฎ 4 ข้อในการใช้ AI เขียนโค้ดอย่างปลอดภัย
-
-<div class="grid grid-cols-2 gap-4 mt-5">
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-1">1. อ่านก่อนรันเสมอ</div>
-    <p class="text-sm text-gray-600">อย่าก๊อปวางแล้วกดรันทันทีโดยไม่อ่าน โดยเฉพาะโค้ดที่ยุ่งเกี่ยวกับการลบไฟล์หรือแก้ไขระบบในเครื่อง</p>
-  </div>
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-1">2. ห้ามส่งข้อมูลลับให้ AI</div>
-    <p class="text-sm text-gray-600">ห้ามวางรหัสผ่าน, ข้อมูลส่วนตัวลูกค้า, เลขบัตรประชาชน หรือข้อมูลลับของบริษัทลงในแชต AI</p>
-  </div>
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-1">3. ขอให้แก้ทีละอย่าง (Step-by-step)</div>
-    <p class="text-sm text-gray-600">อย่าสั่งเพิ่มทีเดียว 10 ฟีเจอร์ ให้เพิ่มทีละ 1 ฟีเจอร์ รันเทสต์ให้ผ่านก่อน แล้วค่อยไปต่อ</p>
-  </div>
-  <div class="card">
-    <div class="font-bold text-blue-700 mb-1">4. เซฟสำรองก่อนแก้ใหญ่</div>
-    <p class="text-sm text-gray-600">ถ้าโค้ดเดิมรันได้อยู่แล้ว ให้ก๊อปไฟล์สำรองไว้ก่อน (เช่น <code>app_v1.py</code>) เผื่อ AI แก้แล้วพังจะได้ย้อนกลับได้</p>
-  </div>
-</div>
-
----
-layout: default
----
-
-<span class="badge badge-amber">Quiz ท้ายบทที่ 5</span>
-
-# เลือก Prompt ที่ดีที่สุดเมื่อโปรแกรม Error!
-
-รันไฟล์ `expense.py` แล้วเกิด `ValueError: could not convert string to float: 'ห้าสิบ'` ข้อใดคือการถาม AI ที่ดีที่สุด?
-
-<div class="grid grid-cols-2 gap-2.5 mt-3 text-xs">
-  <div class="card"><b>ก.</b> "โค้ดพัง ช่วยแก้ให้หน่อย"</div>
-  <div class="card"><b>ข.</b> "เขียนโปรแกรมใหม่ให้หมดเลย อันนี้รันไม่ได้"</div>
-  <div class="card"><b>ค.</b> "รันโค้ดนี้แล้วเจอ <code>ValueError: could not convert string to float: 'ห้าสิบ'</code> [แนบโค้ด] ช่วยอธิบายสาเหตุและแก้ให้ดักกรณีพิมพ์ตัวอักษรด้วย"</div>
-  <div class="card"><b>ง.</b> ส่งเฉพาะชื่อไฟล์ <code>expense.py</code> ไปให้ AI เดาเองว่าผิดตรงไหน</div>
-</div>
-
-<div v-click class="quiz-answer">
-  <b>เฉลย: ข้อ ค!</b> เพราะให้ทั้ง <b>ข้อความ Error จริง</b> + <b>โค้ดเดิม</b> + <b>เป้าหมายชัดเจน</b> (ให้ดักกรณีพิมพ์ผิดด้วย <code>try/except</code>) ทำให้ AI แก้ได้ตรงจุดและเรายังเข้าใจสาเหตุไปด้วย
-</div>
-
----
-layout: section
----
-
-<span class="badge badge-green">Part 6</span>
+<span class="badge badge-green">Part 5</span>
 
 # Mini-Project: โปรแกรมรายรับ-รายจ่าย
 
-ลงมือสร้าง `expense_tracker.py` ด้วยพื้นฐาน Python แล้วใช้ AI ช่วยต่อยอดฟีเจอร์จริง!
+ลงมือเขียน `expense_tracker.py` ด้วยตัวเองจากความรู้พื้นฐาน Python ทั้งหมดที่เรียนมา!
 
 ---
 layout: default
 ---
 
-<span class="badge badge-green">Part 6 · Blueprint</span>
+<span class="badge badge-green">Part 5 · Blueprint</span>
 
 # ภาพรวมโปรเจกต์ `expense_tracker.py`
 
@@ -1316,14 +972,14 @@ layout: default
 </div>
 
 <div class="card-blue mt-5 text-sm">
-  <b>ขั้นที่ 1:</b> สร้างไฟล์ใหม่ชื่อ <code>expense_tracker.py</code> ใน VS Code แล้วนำโค้ดตั้งต้นใน 2 สไลด์ถัดไปลองรันให้ผ่านก่อนครับ
+  <b>ขั้นที่ 1:</b> สร้างไฟล์ใหม่ชื่อ <code>expense_tracker.py</code> ใน VS Code แล้วลงมือพิมพ์โค้ดตั้งต้นใน 2 สไลด์ถัดไปลองรันให้ผ่านก่อนครับ
 </div>
 
 ---
 layout: default
 ---
 
-<span class="badge badge-green">Part 6 · Starter Code (1/2)</span>
+<span class="badge badge-green">Part 5 · Starter Code (1/2)</span>
 
 # โค้ดตั้งต้น: โหลด/เซฟไฟล์ และเพิ่มรายการ
 
@@ -1374,7 +1030,7 @@ def add_record(records):
 layout: default
 ---
 
-<span class="badge badge-green">Part 6 · Starter Code (2/2)</span>
+<span class="badge badge-green">Part 5 · Starter Code (2/2)</span>
 
 # โค้ดตั้งต้น: สรุปยอด และเมนูหลัก
 
@@ -1428,29 +1084,29 @@ while True:
 layout: default
 ---
 
-<span class="badge badge-green">Part 6 · AI Workshop Challenge</span>
+<span class="badge badge-green">Part 5 · Hands-on Challenge</span>
 
-# โจทย์ลงมือทำ: ใช้ AI ช่วยต่อยอดฟีเจอร์!
+# โจทย์ลงมือเขียนเอง: ต่อยอดฟีเจอร์ใหม่!
 
-เปิด **ChatGPT / Gemini / Claude** วางโค้ด `expense_tracker.py` ของเรา แล้วลองเลือกต่อยอดอย่างน้อย **1–2 ภารกิจ**:
+ลองเขียนโค้ดต่อยอด `expense_tracker.py` ด้วยตัวเองอย่างน้อย **1–2 ภารกิจ** จากความรู้ Part 1–4:
 
 <div class="grid grid-cols-3 gap-4 mt-4">
   <div class="card-green">
     <div class="font-bold text-green-700 mb-1">⭐ ระดับง่าย</div>
-    <p class="text-sm text-gray-700">เพิ่ม <b>วันที่อัตโนมัติ</b> และ <b>หมวดหมู่</b> (เช่น อาหาร, เดินทาง, อื่นๆ) พร้อมกัน Error เวลาผู้ใช้พิมพ์จำนวนเงินผิด</p>
+    <p class="text-sm text-gray-700">เพิ่มช่องรับ <b>หมวดหมู่ (<code>category</code>)</b> เช่น อาหาร, เดินทาง, อื่นๆ ลงใน <code>dict</code> และแสดงผลในหน้าสรุปยอด</p>
   </div>
   <div class="card-blue">
     <div class="font-bold text-blue-700 mb-1">⭐⭐ ระดับกลาง</div>
-    <p class="text-sm text-gray-700">เพิ่มเมนู <b>ลบรายการตามลำดับเลข</b> และเมนู <b>ค้นหารายการจากชื่อ</b></p>
+    <p class="text-sm text-gray-700">เพิ่มเมนู <b>ลบรายการตามลำดับเลข</b> (ใช้ <code>records.pop(index - 1)</code>) แล้วบันทึกทับไฟล์ JSON</p>
   </div>
   <div class="card-amber">
     <div class="font-bold text-amber-800 mb-1">⭐⭐⭐ ระดับท้าทาย</div>
-    <p class="text-sm text-gray-700">เพิ่มเมนู <b>Export เป็นไฟล์ CSV</b> เพื่อนำไปเปิดดูต่อใน Microsoft Excel / Google Sheets ได้เลย!</p>
+    <p class="text-sm text-gray-700">เพิ่มเมนู <b>ค้นหารายการจากชื่อ</b> (วนลูป <code>for</code> แล้วเช็กด้วย <code>if keyword in r["title"]:</code>)</p>
   </div>
 </div>
 
-<div class="prompt-box mt-4 text-xs">
-  <b>ตัวอย่าง Prompt ตั้งต้น:</b> "นี่คือโค้ด Python โปรแกรมรายรับ-รายจ่ายของฉัน [วางโค้ด] ช่วยเพิ่มฟีเจอร์ [ระบุฟีเจอร์ที่เลือก] โดยใช้แค่ Python มาตรฐาน อธิบายจุดที่เพิ่มให้เข้าใจง่าย และแสดงโค้ดฉบับเต็มให้หน่อย"
+<div class="card-blue mt-4 text-xs">
+  💡 <b>คำแนะนำการฝึกเขียนมือ:</b> ค่อยๆ เพิ่มทีละ 1 ฟังก์ชัน กด <code>Ctrl + S</code> แล้วลองรันทดสอบใน Terminal ทุกครั้ง หากเจอ Error ให้ลองอ่านเลขบรรทัดใน <code>Traceback</code> เพื่อหาจุดแก้ด้วยตัวเองก่อนครับ
 </div>
 
 ---
@@ -1464,16 +1120,16 @@ class: text-center
 
 <div class="grid grid-cols-3 gap-4 mt-5 text-left">
   <div class="card">
-    <div class="font-bold text-blue-600 mb-1">สิ่งที่คุณทำได้ในรอบที่ 1</div>
-    <p class="text-xs text-gray-600">ติดตั้ง Python + VS Code, เขียนตัวแปร เงื่อนไข ลูป ลิสต์ ดิกชันนารี ฟังก์ชัน และเซฟไฟล์ JSON</p>
+    <div class="font-bold text-blue-600 mb-1">พื้นฐานที่เขียนเองได้แล้ว</div>
+    <p class="text-xs text-gray-600">ติดตั้ง Python + VS Code, เขียนตัวแปร, ชนิดข้อมูล, เงื่อนไข <code>if/else</code> และลูป <code>for/while</code></p>
   </div>
   <div class="card">
-    <div class="font-bold text-purple-600 mb-1">พลังเสริมจาก AI</div>
-    <p class="text-xs text-gray-600">รู้วิธีสั่ง ChatGPT / Gemini / Claude ให้ช่วยเขียน อธิบาย และแก้บั๊กโค้ด Python อย่างปลอดภัย</p>
+    <div class="font-bold text-purple-600 mb-1">โครงสร้างข้อมูล &amp; ไฟล์</div>
+    <p class="text-xs text-gray-600">จัดการข้อมูลด้วย <code>list</code>, <code>dict</code>, แยกงานเป็นฟังก์ชัน <code>def</code> และบันทึกถาวรลงไฟล์ JSON</p>
   </div>
-  <div class="card">
-    <div class="font-bold text-green-600 mb-1">พร้อมลุยต่อรอบที่ 2</div>
-    <p class="text-xs text-gray-600">วันต่อไปเราจะอัปเกรดโปรแกรมให้กัน Error ได้ ใช้ วันที่/โมดูล และติดตั้ง Library ภายนอกด้วย <code>pip</code>!</p>
+  <div class="card-green">
+    <div class="font-bold text-green-700 mb-1">พร้อมลุยต่อรอบที่ 2</div>
+    <p class="text-xs text-gray-700">วันต่อไปเราจะอัปเกรดโปรแกรมให้กัน Error ด้วย <code>try/except</code>, ใช้วันที่/โมดูล และลง Library ด้วย <code>pip</code>!</p>
   </div>
 </div>
 
@@ -1508,7 +1164,7 @@ layout: section
 
 <span class="badge badge-purple">รอบที่ 2 · วันต่อไป (3 ชั่วโมง)</span>
 
-# Python ระดับใช้งานจริง & ต่อยอดด้วย AI
+# Python ระดับใช้งานจริง & แพ็กเกจภายนอก
 
 เติมหัวข้อสำคัญที่คนเขียน Python ต้องรู้ เพื่อสร้างโปรแกรมที่เสถียรและใช้งานได้จริงในงานประจำวัน
 
@@ -1535,7 +1191,7 @@ layout: default
   </div>
   <div class="card-green">
     <div class="font-bold text-green-700">Part 10 · Mini-Project v2 (50 นาที)</div>
-    <div class="text-sm text-gray-700 mt-1">อัปเกรด <code>expense_tracker.py</code> ให้กันพัง ลงวันที่อัตโนมัติ และ Export Excel ด้วย AI</div>
+    <div class="text-sm text-gray-700 mt-1">อัปเกรด <code>expense_tracker.py</code> ให้กันพัง ลงวันที่อัตโนมัติ และ Export ไฟล์ Excel ด้วยตัวเอง</div>
   </div>
 </div>
 
@@ -1821,7 +1477,7 @@ print(helper.format_baht(1500))  # 1,500.00 บาท
     </ul>
   </div>
   <div class="card-blue text-xs">
-    💡 เมื่อโปรเจกต์เริ่มยาวเกิน 100 บรรทัด การแยกไฟล์เป็นโมดูลย่อย (เช่น <code>storage.py</code>, <code>menu.py</code>) จะทำให้ทั้งเราและ AI อ่าน-แก้โค้ดได้ง่ายขึ้นมาก!
+    💡 เมื่อโปรเจกต์เริ่มยาวเกิน 100 บรรทัด การแยกไฟล์เป็นโมดูลย่อย (เช่น <code>storage.py</code>, <code>menu.py</code>) จะทำให้โค้ดอ่านง่ายและดูแลรักษาได้สะดวกขึ้นมาก!
   </div>
 </div>
 
@@ -1901,11 +1557,16 @@ if re.match(r"^\d{3}-\d{3}-\d{4}$", phone):
 
 <div class="pl-6 mt-10 space-y-3 text-sm">
   <div class="card-blue">
-    <b>มือใหม่ต้องท่อง RegEx ไหม?</b><br>
-    <b>ไม่ต้องท่องเลยครับ!</b> แค่รู้ว่ามีโมดูล <code>re</code> ไว้ตรวจ/ดึงข้อความตามแพตเทิร์น แล้วสั่งให้ <b>ChatGPT / Gemini / Claude</b> ช่วยเขียนและอธิบาย Pattern ให้เราได้เลย!
+    <b>สัญลักษณ์ RegEx พื้นฐานที่เจอบ่อย</b>
+    <ul class="mt-1 text-xs font-mono space-y-1 text-gray-700">
+      <li><code>\d</code> — ตัวเลข 0–9 (เช่น <code>\d{3}</code> คือเลข 3 ตัว)</li>
+      <li><code>\w</code> — ตัวอักษร ตัวเลข หรือ <code>_</code></li>
+      <li><code>^</code> / <code>$</code> — จุดเริ่มต้น / จุดสิ้นสุดข้อความ</li>
+      <li><code>+</code> — มีอย่างน้อย 1 ตัวขึ้นไป</li>
+    </ul>
   </div>
-  <div class="prompt-box text-xs">
-    "ช่วยเขียน RegEx ใน Python ด้วยโมดูล <code>re</code> สำหรับเช็กว่าข้อความเป็นอีเมลที่ถูกต้องหรือไม่ พร้อมตัวอย่างทดสอบ 3 เคส"
+  <div class="card text-xs">
+    💡 <b>Tip:</b> ใช้เว็บฟรีอย่าง <code>regex101.com</code> ช่วยลองเทสต์แพตเทิร์นก่อนนำมาเขียนใน Python ได้ครับ
   </div>
 </div>
 
@@ -1986,7 +1647,7 @@ pip uninstall openpyxl
     </ul>
   </div>
   <div class="card-amber text-xs">
-    💡 <b>Tip:</b> ถ้า AI เขียนโค้ดที่มี <code>import ...</code> แล้วขึ้น <code>ModuleNotFoundError</code> แปลว่าต้อง <code>pip install ชื่อแพ็กเกจ</code> ก่อนครับ
+    💡 <b>Tip:</b> ถ้ารันโค้ดที่มี <code>import ...</code> แล้วขึ้น <code>ModuleNotFoundError</code> แปลว่าต้องรัน <code>pip install ชื่อแพ็กเกจ</code> ใน Terminal ก่อนครับ
   </div>
 </div>
 
@@ -2034,7 +1695,7 @@ layout: default
 
 <span class="badge badge-amber">Quiz ท้ายบทที่ 9</span>
 
-# ถ้า AI เขียนโค้ดที่มีบรรทัด `import openpyxl` แล้วรันเจอ `ModuleNotFoundError: No module named 'openpyxl'` ต้องแก้ยังไง?
+# ถ้ารันโค้ดที่มีบรรทัด `import openpyxl` แล้วเจอ `ModuleNotFoundError: No module named 'openpyxl'` ต้องแก้ยังไง?
 
 <div class="grid grid-cols-2 gap-2.5 mt-4 text-sm">
   <div class="card"><b>ก.</b> ลบบรรทัด <code>import openpyxl</code> ทิ้ง</div>
@@ -2055,7 +1716,7 @@ layout: section
 
 # Mini-Project v2: อัปเกรดให้พร้อมใช้จริง!
 
-รวมพลังความรู้รอบที่ 2 (`try/except`, `datetime`, `set`, `pip`) + AI อัปเกรด `expense_tracker.py`
+รวมพลังความรู้รอบที่ 2 (`try/except`, `datetime`, `set`, `pip`) อัปเกรด `expense_tracker.py` ด้วยตัวเอง
 
 ---
 layout: default
@@ -2065,7 +1726,7 @@ layout: default
 
 # โจทย์ลงมือทำ: อัปเกรด `expense_tracker.py` → เวอร์ชัน 2
 
-เปิดโปรเจกต์เดิมจากรอบที่ 1 แล้วใช้ความรู้รอบที่ 2 + **ChatGPT / Gemini / Claude** อัปเกรดให้ครบทั้ง 4 จุด:
+เปิดโปรเจกต์เดิมจากรอบที่ 1 แล้วเขียนโค้ดอัปเกรดด้วยความรู้รอบที่ 2 ให้ครบทั้ง 4 จุด:
 
 <div class="grid grid-cols-2 gap-3 mt-3">
   <div class="card">
@@ -2082,12 +1743,12 @@ layout: default
   </div>
   <div class="card-green">
     <div class="font-bold text-green-700 mb-1">4. Export เป็นไฟล์ Excel (<code>.xlsx</code>)</div>
-    <p class="text-xs text-gray-700">สร้าง <code>.venv</code> → <code>pip install openpyxl</code> แล้วให้ AI ช่วยเพิ่มเมนูส่งออกเป็นไฟล์ Excel!</p>
+    <p class="text-xs text-gray-700">สร้าง <code>.venv</code> → <code>pip install openpyxl</code> แล้วเขียนฟังก์ชันส่งออกรายการเป็นไฟล์ <code>expenses.xlsx</code></p>
   </div>
 </div>
 
-<div class="prompt-box mt-3 text-xs">
-  <b>ตัวอย่าง Prompt:</b> "นี่คือโค้ด <code>expense_tracker.py</code> ของฉัน [วางโค้ด] ช่วยอัปเกรดให้: 1) ดัก <code>ValueError</code> ด้วย <code>try/except</code> 2) บันทึกวันที่อัตโนมัติด้วย <code>datetime</code> 3) เพิ่มเมนู Export เป็น <code>expenses.xlsx</code> ด้วย <code>openpyxl</code> ขอโค้ดอ่านง่ายพร้อมคอมเมนต์ภาษาไทย"
+<div class="card-blue mt-3 text-xs">
+  💡 <b>คำใบ้การเขียน Export Excel:</b> สร้างสมุดงานด้วย <code>wb = openpyxl.Workbook()</code>, ดึงชีตด้วย <code>ws = wb.active</code>, เพิ่มทีละแถวด้วย <code>ws.append([...])</code> แล้วบันทึกด้วย <code>wb.save("expenses.xlsx")</code>
 </div>
 
 ---
@@ -2102,7 +1763,7 @@ class: text-center
 <div class="grid grid-cols-3 gap-4 mt-5 text-left">
   <div class="card">
     <div class="font-bold text-blue-600 mb-1">รอบที่ 1 (พื้นฐานแกนหลัก)</div>
-    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และการใช้ AI ช่วยเขียน-แก้โค้ด</p>
+    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และสร้าง Mini-Project v1</p>
   </div>
   <div class="card">
     <div class="font-bold text-purple-600 mb-1">รอบที่ 2 (ระดับใช้งานจริง)</div>
@@ -2135,7 +1796,7 @@ class: text-center
 <div class="grid grid-cols-3 gap-3 max-w-2xl mx-auto mt-5 text-xs text-gray-600">
   <div class="card"><b>Part 11</b><br>OOP, Classes, <code>__init__</code>, <code>self</code>, Properties, Methods &amp; Magic Methods</div>
   <div class="card"><b>Part 12</b><br>Inheritance, Polymorphism, Encapsulation &amp; Inner Classes</div>
-  <div class="card-green"><b>Part 13</b><br>Mini-Project v3 (OOP + AI)</div>
+  <div class="card-green"><b>Part 13</b><br>Mini-Project v3 (OOP)</div>
 </div>
 
 ---
@@ -2167,7 +1828,7 @@ layout: default
   </div>
   <div class="card-green">
     <div class="font-bold text-green-700 mb-1">Part 13 · Mini-Project v3 (40 นาที)</div>
-    <p class="text-xs text-gray-700">ให้ AI ช่วย Refactor โปรแกรม <code>expense_tracker.py</code> เป็นโครงสร้าง OOP แบบมืออาชีพ</p>
+    <p class="text-xs text-gray-700">ลงมือ Refactor โปรแกรม <code>expense_tracker.py</code> เป็นโครงสร้าง OOP แบบมืออาชีพ</p>
   </div>
 </div>
 
@@ -2203,7 +1864,7 @@ layout: default
 </div>
 
 <div class="card-blue mt-4 text-sm">
-  <b>ทำไมต้องเรียน OOP?</b> โค้ดส่วนใหญ่ในโลกจริงและ Library ที่เรา <code>pip install</code> (เช่น <code>openpyxl</code>, <code>pandas</code>) ล้วนสร้างด้วย Class ทั้งหมด — อ่าน OOP ออก = ใช้ Library และคุม AI ได้คล่องขึ้นมาก!
+  <b>ทำไมต้องเรียน OOP?</b> โค้ดส่วนใหญ่ในโลกจริงและ Library ที่เรา <code>pip install</code> (เช่น <code>openpyxl</code>, <code>pandas</code>) ล้วนสร้างด้วย Class ทั้งหมด — อ่าน OOP ออก = ใช้ Library และออกแบบโปรเจกต์ใหญ่ได้คล่องขึ้นมาก!
 </div>
 
 ---
@@ -2489,7 +2150,7 @@ class: text-center
 
 <div class="card max-w-lg mx-auto mt-5 text-sm text-gray-700">
   พักสมองจาก Class, <code>__init__</code>, <code>self</code> และ Magic Methods กันสักครู่ครับ<br>
-  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 12–13 (เสาหลัก OOP &amp; Refactor เป็น OOP ด้วย AI)</b>
+  <b>กลับมาเจอกันอีก 15 นาที</b> เพื่อลุยต่อ <b>Part 12–13 (เสาหลัก OOP &amp; Refactor เป็น OOP)</b>
 </div>
 
 ---
@@ -2699,9 +2360,9 @@ layout: section
 
 <span class="badge badge-green">Part 13</span>
 
-# Mini-Project v3: อัปเกรดเป็น OOP ด้วย AI
+# Mini-Project v3: อัปเกรดเป็น OOP
 
-เปลี่ยน `expense_tracker.py` จากสไตล์ฟังก์ชัน เป็นโครงสร้าง Class แบบมืออาชีพด้วย ChatGPT / Gemini / Claude
+เปลี่ยน `expense_tracker.py` จากสไตล์ฟังก์ชัน เป็นโครงสร้าง Class แบบมืออาชีพด้วยตัวเอง
 
 ---
 layout: default
@@ -2711,7 +2372,7 @@ layout: default
 
 # โจทย์ลงมือทำ: Refactor `expense_tracker.py` เป็น OOP!
 
-ใช้ความรู้ OOP ที่เรียนมาในรอบที่ 3 ออกแบบโครงสร้าง แล้วสั่ง **ChatGPT / Gemini / Claude** ช่วยแปลงโค้ดให้สะอาดขึ้น:
+ใช้ความรู้ OOP ที่เรียนมาในรอบที่ 3 ออกแบบและลงมือเขียนโค้ดใหม่ให้สะอาดเป็นระบบ:
 
 <div class="grid grid-cols-3 gap-3 mt-3">
   <div class="card">
@@ -2728,8 +2389,8 @@ layout: default
   </div>
 </div>
 
-<div class="prompt-box mt-3 text-xs">
-  <b>ตัวอย่าง Prompt:</b> "นี่คือโค้ด <code>expense_tracker.py</code> เวอร์ชันเดิมของฉัน [วางโค้ด] ช่วย Refactor เป็นโครงสร้าง OOP โดยมี <code>class Transaction</code> (มี <code>__str__</code>), คลาสลูก <code>Income</code> และ <code>Expense</code> (มี <code>signed_amount()</code>), และ <code>class ExpenseTracker</code> ที่ใช้ Encapsulation (<code>__records</code>) เก็บและเซฟลง JSON พร้อมคอมเมนต์ภาษาไทยอธิบายทุกส่วน"
+<div class="card-blue mt-3 text-xs">
+  💡 <b>ลำดับการลงมือเขียน:</b> เริ่มจากสร้าง <code>class Transaction</code> และทดสอบ <code>print(t1)</code> ก่อน → ต่อด้วยคลาสลูก <code>Income</code> / <code>Expense</code> → แล้วค่อยประกอบเข้ากับ <code>class ExpenseTracker</code> ทีละ Method ครับ
 </div>
 
 ---
@@ -2744,7 +2405,7 @@ class: text-center
 <div class="grid grid-cols-3 gap-3.5 mt-5 text-left">
   <div class="card">
     <div class="font-bold text-blue-600 mb-1">รอบที่ 1 (พื้นฐานแกนหลัก)</div>
-    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และการใช้ AI ช่วยเขียน-แก้โค้ด</p>
+    <p class="text-xs text-gray-600">ตัวแปร, ชนิดข้อมูล, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON และสร้าง Mini-Project v1</p>
   </div>
   <div class="card">
     <div class="font-bold text-purple-600 mb-1">รอบที่ 2 (ระดับใช้งานจริง)</div>
@@ -2776,7 +2437,7 @@ class: text-center
 
 <div class="grid grid-cols-2 gap-3 max-w-xl mx-auto mt-5 text-xs text-gray-600">
   <div class="card"><b>Part 14 · File Handling</b><br>Open, Read, Write/Create &amp; Delete Files</div>
-  <div class="card-green"><b>Part 15 · File Automation + AI</b><br>สร้างสคริปต์จัดการไฟล์อัตโนมัติอย่างปลอดภัย</div>
+  <div class="card-green"><b>Part 15 · File Automation</b><br>เขียนสคริปต์จัดการไฟล์อัตโนมัติอย่างปลอดภัย</div>
 </div>
 
 ---
@@ -2787,7 +2448,7 @@ layout: section
 
 # Python File Handling
 
-อ่าน เขียน สร้าง และลบไฟล์ในเครื่องอย่างเป็นระบบและปลอดภัย พร้อมต่อยอดทำระบบจัดการไฟล์อัตโนมัติด้วย AI
+อ่าน เขียน สร้าง และลบไฟล์ในเครื่องอย่างเป็นระบบและปลอดภัย พร้อมลงมือเขียนสคริปต์จัดการไฟล์อัตโนมัติ
 
 ---
 layout: default
@@ -2803,8 +2464,8 @@ layout: default
     <p class="text-sm text-gray-600">Python File Handling (โหมดเปิดไฟล์), Read Files, Write/Create Files และ Delete Files อย่างปลอดภัย</p>
   </div>
   <div class="card-green">
-    <div class="font-bold text-green-700 mb-1">Part 15 · Workshop จัดการไฟล์ด้วย AI</div>
-    <p class="text-sm text-gray-700">ใช้ ChatGPT / Gemini / Claude สร้างสคริปต์รวมไฟล์/จัดระเบียบโฟลเดอร์ พร้อมเทคนิค <b>Dry-Run</b> ก่อนลบไฟล์จริง</p>
+    <div class="font-bold text-green-700 mb-1">Part 15 · Workshop จัดการไฟล์อัตโนมัติ</div>
+    <p class="text-sm text-gray-700">ลงมือเขียนสคริปต์รวมไฟล์/จัดระเบียบโฟลเดอร์ด้วยโมดูล <code>os</code> พร้อมเทคนิค <b>Dry-Run</b> ก่อนลบไฟล์จริง</p>
   </div>
 </div>
 
@@ -2948,7 +2609,7 @@ if os.path.exists("empty_folder"):
     <b>กฎปลอดภัยก่อนสั่งลบไฟล์ด้วยโค้ด:</b><br>
     1) ลอง <code>print(file_path)</code> ดูก่อน (Dry-Run) แทน <code>os.remove()</code><br>
     2) ทดสอบในโฟลเดอร์จำลอง (<code>test_folder</code>) เสมอ<br>
-    3) อ่านโค้ดที่ AI เขียนให้ละเอียดทุกครั้งก่อนรัน!
+    3) สำรองข้อมูลสำคัญก่อนรันสคริปต์ลบไฟล์ทุกครั้ง!
   </div>
 </div>
 
@@ -2975,20 +2636,20 @@ layout: default
 layout: default
 ---
 
-<span class="badge badge-green">Part 15 · File Automation + AI</span>
+<span class="badge badge-green">Part 15 · File Automation Workshop</span>
 
-# Workshop: ใช้ AI ช่วยสร้างสคริปต์จัดการไฟล์อัตโนมัติ
+# Workshop: ลงมือเขียนสคริปต์จัดการไฟล์อัตโนมัติ
 
-ลองเลือกโจทย์งานออฟฟิศที่เจอบ่อย แล้วสั่ง **ChatGPT / Gemini / Claude** ช่วยเขียนสคริปต์ Python (เน้น **Dry-Run** ก่อนเสมอ!):
+ลองเลือกโจทย์งานออฟฟิศที่เจอบ่อย แล้วลงมือเขียนสคริปต์ Python ด้วยโมดูล `os` (เน้น **Dry-Run** ด้วย `print()` ก่อนเสมอ!):
 
 <div class="grid grid-cols-3 gap-3 mt-3">
   <div class="card">
     <div class="font-bold text-blue-700 mb-1">1. รวมไฟล์ข้อความ</div>
-    <p class="text-xs text-gray-600">อ่านไฟล์ <code>.txt</code> ทุกไฟล์ในโฟลเดอร์มารวมเป็นไฟล์สรุปไฟล์เดียว (<code>merged.txt</code>) พร้อมคั่นชื่อไฟล์</p>
+    <p class="text-xs text-gray-600">วนลูป <code>os.listdir()</code> อ่านไฟล์ <code>.txt</code> ทุกไฟล์ในโฟลเดอร์มารวมเป็นไฟล์เดียว (<code>merged.txt</code>) พร้อมคั่นชื่อไฟล์</p>
   </div>
   <div class="card">
     <div class="font-bold text-blue-700 mb-1">2. จัดระเบียบไฟล์อัตโนมัติ</div>
-    <p class="text-xs text-gray-600">แยกไฟล์ในโฟลเดอร์ <code>Downloads</code> ตามนามสกุล เช่น รูปภาพ, PDF, Excel เข้าโฟลเดอร์ย่อย</p>
+    <p class="text-xs text-gray-600">แยกไฟล์ในโฟลเดอร์ทดสอบตามนามสกุล (<code>.endswith(".jpg")</code>, <code>.pdf</code>) แล้วสร้างโฟลเดอร์ย่อยด้วย <code>os.makedirs()</code></p>
   </div>
   <div class="card-green">
     <div class="font-bold text-green-700 mb-1">3. ล้างไฟล์ชั่วคราวแบบปลอดภัย</div>
@@ -2996,8 +2657,8 @@ layout: default
   </div>
 </div>
 
-<div class="prompt-box mt-3 text-xs">
-  <b>ตัวอย่าง Prompt ปลอดภัย:</b> "ช่วยเขียนสคริปต์ Python ใช้โมดูลมาตรฐาน (<code>os</code>) สำหรับหาไฟล์ <code>.tmp</code> ในโฟลเดอร์ <code>test_files</code> ให้พิมพ์รายชื่อไฟล์ทั้งหมดออกมาดูก่อน และถามยืนยัน <code>y/n</code> จากผู้ใช้ก่อนลบด้วย <code>os.remove()</code> พร้อมคอมเมนต์ภาษาไทย"
+<div class="card-blue mt-3 text-xs">
+  💡 <b>คำใบ้การเขียน:</b> ใช้ <code>for name in os.listdir("test_files"):</code> เช็กนามสกุลด้วย <code>if name.endswith(".tmp"):</code> แล้วค่อย <code>print(name)</code> ตรวจดูก่อนลบจริงครับ
 </div>
 
 ---
@@ -3007,12 +2668,12 @@ class: text-center
 
 <span class="badge badge-green">Wrap Up · จบครบทั้ง 4 รอบ</span>
 
-# ยินดีด้วย! คุณจบหลักสูตร Python Basic to AI ครบทุกส่วนแล้ว 🎉
+# ยินดีด้วย! คุณจบหลักสูตร Python Programming ครบทุกส่วนแล้ว 🎉
 
 <div class="grid grid-cols-4 gap-3 mt-5 text-left">
   <div class="card">
     <div class="font-bold text-blue-600 mb-1">รอบที่ 1</div>
-    <p class="text-xs text-gray-600">พื้นฐานแกนหลัก, ตัวแปร, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON &amp; AI Prompting</p>
+    <p class="text-xs text-gray-600">พื้นฐานแกนหลัก, ตัวแปร, เงื่อนไข, ลูป, List/Dict, ฟังก์ชัน, JSON &amp; Mini-Project v1</p>
   </div>
   <div class="card">
     <div class="font-bold text-purple-600 mb-1">รอบที่ 2</div>
@@ -3024,10 +2685,10 @@ class: text-center
   </div>
   <div class="card-green">
     <div class="font-bold text-green-700 mb-1">รอบที่ 4</div>
-    <p class="text-xs text-gray-700">File Handling (Open, Read, Write/Create, Delete) &amp; File Automation อย่างปลอดภัยด้วย AI</p>
+    <p class="text-xs text-gray-700">File Handling (Open, Read, Write/Create, Delete) &amp; เขียนสคริปต์จัดการไฟล์อัตโนมัติอย่างปลอดภัย</p>
   </div>
 </div>
 
 <div class="mt-6 text-sm text-gray-500">
-  อย่าลืมทำ <b>Post-test</b> เทียบคะแนนกับตอนเริ่มต้น · ขอบคุณทุกคนที่ร่วมเดินทางกันจนจบหลักสูตรครับ!
+  ฝึกเขียนบ่อยๆ จากโจทย์ใกล้ตัว แล้วจะเก่งขึ้นเรื่อยๆ ครับ · ขอบคุณทุกคนที่ร่วมเดินทางกันจนจบหลักสูตร!
 </div>
